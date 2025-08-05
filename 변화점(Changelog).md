@@ -135,6 +135,8 @@
   - World Congress Reformation (v 12)
   - World Congress Reformation INT
 
+***
+
 ### 2025년 6월 18일 **(+추가 모드)**
 - Even More Resources for Vox Populi UCS 모드가 추가되었습니다. (미번역)
 
