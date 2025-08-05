@@ -1,6 +1,6 @@
 (아마도) 더 이상 업데이트가 없는 VP용 모드가 대부분입니다. 최신 VP에서 정상 작동을 보증하지 않습니다.
 
-### VP의 한국어 번역 모드:  
+### VP 한국어 번역 모드  
 [(1L) Community Patch INT](https://github.com/LoneGazebo/Community-Patch-DLL)  
 커뮤니티 패치의 한국어 모드입니다. 커뮤니티 패치는 새로운 DLL 테이블과 함수, Lua 이벤트, 수많은 버그 픽스, 그리고 향상된 AI를 포함하는 VP의 핵심 모드입니다.  
 
@@ -15,7 +15,7 @@ VP용 분대의 한국어 모드입니다. VP용 분대 모드는 스타크래�
 
 ***
 
-### VP에서 별도로 분리되거나 추가될 예정인 모드:  
+### VP에서 분리, 추가될 예정인 모드  
 [(over) More Unique Components for VP (v 89)](https://forums.civfanatics.com/resources/unofficial-hotfixed-3rd-and-4th-unique-component-for-vp.32457/)  
 (overL) More Unique Components for VP (v 89) INT  
 VP용 3, 4번째 고유 요소 혹은 더 많은 고유 요소 모드입니다. VP 원본에 합쳐질 예정이라 업데이트가 멈췄고 최신 버전에서 실행만 되도록 한 패치된 버전을 썼습니다. 워낙 필수취급 받는 모드라 번역을 시도한 분이 한 둘이 아닌데 [ㅂㅈㅈㅈ님 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=195158) 이 있고, [ㅇㅇ(周年)님이 쓴 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=331075) 도 있고, [계몽 모드용으로 만든 CAYM님 번역본](https://cafe.naver.com/civilization4/289556) 도 있습니다. 여기에 포함된 한국어 번역은 [CAYM님의 4UCUA 한국어 모드](https://cafe.naver.com/civilization4/289556) 를 기반으로 수정을 한 버전입니다.  
@@ -28,7 +28,7 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 
 ***
 
-### VP용 편의성 모드:  
+### VP용 편의성 모드  
 [(ui) List Enhancements for VP](https://forums.civfanatics.com/threads/list-enhancements-for-vp.638546/) KR  
 도시 화면의 유닛 목록을 개선시켜주는 모드입니다.
 
@@ -88,7 +88,7 @@ Wake All and Upgrade All Units In Military Overview (v 1) (INT)
 
 ***
 
-### VP용 컨텐츠 모드:  
+### VP용 컨텐츠 모드  
 [!Jarcast's Hidden Wonders (VP) KR (v 2)](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=418755)  
 More Wonder와는 별개의 모드로 함께 사용 가능한 불가사의 추가 모드입니다. 팀타님이 원본을 수정해서 만드셨기에 별도의 [원본 모드](https://forums.civfanatics.com/threads/jarcasts-hidden-wonders-for-vp.698137/)를 요구하지 않습니다.  
 
@@ -213,7 +213,7 @@ World Congress Reformation (v 12) INT
 
 ***
 
-### 번역은 완료되었으나 포함되지 않은 모드:  
+### 모드팩에 포함되지 않은 모드  
 [(ui) List Enhancements for VP](https://forums.civfanatics.com/threads/list-enhancements-for-vp.638546/)  
 도시 화면의 유닛 목록을 개선시켜주는 모드입니다.  
 ※ 모드팩 한정으로 UI가 망가져 플레이에 불편을 주기에 모드팩에서 제외됩니다.  
@@ -238,7 +238,7 @@ Recon Pay (Xtra2) Free ZoC (v 3) INT
 
 ***
 
-### 번역이 안 되어 포함되지 않은 모드:  
+### 아직 포함되지 않은 미번역 모드  
 [(7a) VP Events Overhaul (Expansion Pack system) (v 2.1)](https://forums.civfanatics.com/threads/7a-vp-events-overhaul-expansion-pack-system.688052/)  
 VP 커뮤니티 이벤트 모드를 오버홀하는 모드입니다.  
 ※ 최신 VP와 호환되지 않는다는 보고가 있습니다.  
@@ -261,7 +261,7 @@ VP 커뮤니티 이벤트 모드를 오버홀하는 모드입니다.
 
 ***
 
-### 영구적으로 제외하기로 결정한 모드:  
+### 영구 제외된 모드  
 [(n) Religious Victory](https://forums.civfanatics.com/threads/religious-victory.689729/)  
 종교 승리를 추가해주는 모드입니다. 번역까지 끝마쳤지만, 게임이 아예 진행 불가능한 문제가 있어 제외되었습니다.  
 
