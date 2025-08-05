@@ -1,4 +1,4 @@
-### 2025년 8월 4일 **(+추가 모드)**
+### [2025년 8월 4일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=423353) **(+추가 모드)**
 - **(기본 + 추가 모드)** 34UC 모드 v89 공식 버전을 반영했습니다. 이전부터 패치해와서 달라진 건 없습니다.
 - **(기본)** 이제 설치 파일에 34UC 모드를 포함했습니다.
 - (overhaul) Enlightenment Era for VP 모드의 업데이트를 반영했습니다.
@@ -20,7 +20,7 @@
 
 ***
 
-### 2025년 7월 22일 **(+추가 모드)**
+### [2025년 7월 22일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=421897) **(+추가 모드)**
 - More Right Click Shortcuts (v 1) 모드가 모드 충돌 문제로 제외됩니다.
 - 모드를 추가했습니다.
   - (visual) Unit Scaling and Formation for VP (v 12) 모드를 추가했습니다.
@@ -32,14 +32,14 @@
 
 ***
 
-### 2025년 7월 17일
+### [2025년 7월 17일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=421262)
 - 일부 남아있던 자연 불가사의를 자연경관으로 수정했습니다.
 - 쓰허위안, 시허위안, 사허위안으로 파편화 되있던 번역을 쓰허위안으로 일관되게 통일했습니다.
 - (over) More Unique Components for VP (v 88) 모드에 [몽골 아샤 버그 패치](https://forums.civfanatics.com/threads/3rd-and-4th-unique-components-for-vp-official-thread.631657/post-16842071)를 적용했습니다.
 
 ***
 
-### 2025년 7월 16일 **(+추가 모드)**
+### [2025년 7월 16일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=421258) **(+추가 모드)**
 - 아래 모드들의 번역본을 원본 모드에 합쳐 Lua 파일 번역을 모드에서도 볼 수 있습니다.
   - (ui) List Enhancements for VP KR
   - Civic And Reform (v 22) KR
@@ -56,7 +56,7 @@
 
 ***
 
-### 2025년 7월 15일 **(+추가 모드)**
+### [2025년 7월 15일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=421152) **(+추가 모드)**
 - Hokaths Proposals 모드 일부를 번역했습니다. (미완료)
 - 모드와 번역을 추가했습니다.
   - More Right Click Shortcuts
@@ -67,7 +67,7 @@
 
 ***
 
-### 2025년 7월 9일 **(+추가 모드)**
+### [2025년 7월 9일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=420819) **(+추가 모드)**
 - 모드와 번역을 추가했습니다.
   - Civic And Reform (Lua 미번역)
   - Counter-Reconnaissance
@@ -77,12 +77,12 @@
 
 ***
 
-### 2025년 7월 5일 **(+추가 모드)**
+### [2025년 7월 5일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=420484) **(+추가 모드)**
 - (6) Future Age for VP 모드에 빠진 번역을 추가했습니다.
 
 ***
 
-### 2025년 7월 3일 **(+추가 모드)**
+### [2025년 7월 3일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=420408) **(+추가 모드)**
 - Even More Resources for Vox Populi UCS의 한국어가 안 나오던 문제를 고쳤습니다.
 - Upgrade All Units Button In Military Overview 모드를 Wake All and Upgrade All Units In Military Overview 모드로 교체하였습니다.
 - 이제 모두 업그레이드 버튼 옆에 모두 깨우기 버튼이 추가됩니다.
@@ -94,20 +94,20 @@
 
 ***
 
-### 2025년 7월 2일
+### [2025년 7월 2일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=420408)
 - 자연경관, 자연 경관, 자연 불가사의로 파편화된 번역을 자연경관으로 일관되게 통일했습니다.
 - Feature를 특성으로 잘못 번역한 것을 특징으로 바로잡았습니다.
 - **(+추가 모드)** (over) More Unique Components for VP (v 88) 모드의 일부 파일이 새로 재개된 (overhaul) Enlightenment Era for VP 모드 개발에 맞춰 모더들에 의해 수정된 것을 반영했습니다.
 
 ***
 
-### 2025년 6월 28일
+### [2025년 6월 28일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=420062)
 - 세계 의회, 세계 대회로 혼용하던 용어를 세계 의회로 일관되게 변경하였습니다.
 - 추가 모드에서 마침내 한국어 미표시된 부분을 전부 해결했습니다.
 
 ***
 
-### 2025년 6월 26일 **(+추가 모드)**
+### [2025년 6월 26일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=419944) **(+추가 모드)**
 - 모드 설치 파일 스크립트(ISS)에 빼먹은 (6) Future Age for VP 모드를 작성했습니다.
 - 한국어로 미표시되던 부분을 고치고 미번역된 부분을 번역했습니다.
 - World Congress Reformation (v 12) 모드가 영어로 나오는 문제를 해결했습니다.
@@ -115,7 +115,7 @@
 
 ***
 
-### 2025년 6월 24일 **(+추가 모드)**
+### [2025년 6월 24일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=419836) **(+추가 모드)**
 - 다음 모드를 추가했습니다.
   - !Jarcast's Hidden Wonders (VP) KR (v 2) - 팀타님 번역
   - (6) Future Age for VP
@@ -142,12 +142,12 @@
 
 ***
 
-### 2025년 6월 16일 **(+추가 모드)**
+### [2025년 6월 16일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=419416) **(+추가 모드)**
 - 설치 파일을 사용자 정의 설치가 가능하도록 수정했습니다.
 
 ***
 
-### 2025년 6월 11일 **(+추가 모드)**
+### [2025년 6월 11일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=419179) **(+추가 모드)**
 - 추가 모드를 처음으로 배포합니다.
 - 다음 모드들이 추가되었습니다.
   - (overhaul) Enhanced Air Warfare 4VP (v 1.9)
@@ -204,11 +204,11 @@
 
 ***
 
-### 2025년 5월 30일
+### [2025년 5월 30일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=418470)
 - 모든 걸작의 제목과 내용을 번역 완료했습니다.
 - 몽골 칭기즈 칸 AI의 대사 중 의미가 정반대인 오역을 수정했습니다.
 - 모드팩 설치파일과 압축파일을 모드와 동일하게 업데이트를 완료했습니다. 불편을 끼쳐드려 죄송합니다.
-- 모드팩(압축 파일)에서 도시 국가가 안 보이던 문제를 수정했습니다. 불편을 끼쳐드려 죄송합니다.
+- 모드팩(압축 파일)에서 [도시 국가가 안 보이던 문제를 수정](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=418505)했습니다. 불편을 끼쳐드려 죄송합니다.
 
 ***
 
@@ -224,7 +224,7 @@
 
 ***
 
-### 2025년 5월 13일
+### [2025년 5월 13일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=417509)
 - 위인 이름 번역 모두 완료하고 걸작 일부를 번역했습니다.
 - 진급(승급)의 일부 번역을 수정했습니다.
 
@@ -236,12 +236,12 @@
 
 ***
 
-### 2025년 5월 3일 오후 9시 16분
+### [2025년 5월 3일 오후 9시 16분](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=416736)
 - 4.21.1 버전 업데이트를 반영했습니다.
 
 ***
 
-### 2025년 5월 3일
+### [2025년 5월 3일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=416695)
 - NewEventText.xml: 인식되지 않는 {4_Turns}를 삭제하고, 원본에 맞게 10 턴으로 고쳤습니다.
 - CIV5HintText.xml: 문명메트로폴리스 한글패치에 내장된 모드 번역 파일에서 미번역된 부분을 번역했습니다.
 - 설치 프로그램 스크립트를 업데이트하고 투표 문명 이름 색상 패치를 따로하지 않고 아예 처음 설치할 때 고를 수 있게 바꿨습니다. (모드 한정)
@@ -254,30 +254,30 @@
 
 ***
 
-### 2025년 4월 17일
-- 배포처를 hyuckkim님의 깃허브 vp_kr 저장소 베타 분기로 바꿨습니다.
-- hyuckkim님께서 PR을 받기 힘드신 상황 같아 handanikr의 vp_kr 저장소 베타 분기로 다시 바꿨습니다.
+### [2025년 4월 17일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=415587)
+- ~~배포처를 [hyuckkim님의 깃허브 vp_kr 저장소 베타 분기](https://github.com/hyuckkim/vp_kr/tree/beta)로 바꿨습니다.~~
+- hyuckkim님께서 PR을 받기 힘드신 상황 같아 [handanikr의 vp_kr 저장소 베타 분기](https://github.com/handanikr/vp_kr/tree/beta)로 다시 바꿨습니다.
 
 ***
 
-### 2025년 4월 13일
+### [2025년 4월 13일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=415353)
 - 광범위한 정보(Extended Information)을 최대한 번역했습니다. (단, 모드팩만 가능합니다.)
 - 분대 설정 모드의 분대 기본 이름을 번역했습니다. (단, 모드팩만 가능합니다.)
 
 ***
 
-### 2025년 4월 6일
+### [2025년 4월 6일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=414658)
 - 차르바그의 비정상적인 ] 를 제거했습니다.
 - 덜 바뀐 language_en_us를 language_ko_kr로 고쳤습니다.
 
 ***
 
-### 2025년 4월 3일
+### [2025년 4월 3일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=414349)
 - 이제 모드팩도 설치 프로그램을 이용할 수 있습니다.
 
 ***
 
-### 2025년 4월 2일
+### [2025년 4월 2일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=414321)
 - 문명메트로폴리스 한국어 패치를 최신 버전에서 기존 hyuckkim님이 쓰던 버전으로 롤백했습니다.
 - 번역된 NewCivilizationText.xml 파일이 올바르게 인식 됩니다.
 - 모드 설치 파일 선택지의 투표에서 문명 색상을 없애는 메뉴가 다시 돌아왔습니다.
@@ -287,20 +287,20 @@
 
 ***
 
-### 2025년 3월 31일
+### [2025년 3월 31일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=414112)
 - 대형항공모함의 문명당 갯수 제한을 2개로 올바르게 고쳤습니다.
 - 야사 제정과 나일강 수위계의 비정상적인 ] 를 제거했습니다.
 
 ***
 
-### 2025년 3월 28일
+### [2025년 3월 28일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=413767)
 - 4.20.2 버전에 맞춰 업데이트를 했습니다.
 - Created by: 를 번역했습니다.
 - 겸헝치를 경험치로 고쳤습니다.
 
 ***
 
-### 2025년 3월 25일
+### [2025년 3월 25일](https://gall.dcinside.com/mgallery/board/modify/?id=civilization&no=413530)
 - 이 때 부터 모드와 모드팩을 함께 배포하기 시작한 현재 보시는 글이 작성되었습니다.
 
 ***
@@ -329,7 +329,7 @@
 
 ***
 
-### 2025년 3월 2일
+### [2025년 3월 2일](https://gall.dcinside.com/mgallery/board/view?id=civilization&no=411701)
 - (1L) Community Patch INT 모드의 파일 구조를 원본 VP 모드와 같게 변경되었습니다.
 - 파일 내부의 코드 순서를 원본 VP 모드와 같게 변경되었습니다.
 - 부자연스러운 번역 및 누락된 코드 수정되었습니다.
@@ -337,6 +337,6 @@
 
 ***
 
-### 2025년 2월 23일
+### [2025년 2월 23일](https://gall.dcinside.com/mgallery/board/view?id=civilization&no=410607)
 - VP 모드 4.19.1 버전과 VP 모드 4.15.2 버전의 한글 패치를 합쳐 모드팩을 만들었습니다.
 - 이 실험적인 모드팩이 2025년 부터 다시 재개된 VP 한국어 모드 제작의 발단이 되었습니다.
