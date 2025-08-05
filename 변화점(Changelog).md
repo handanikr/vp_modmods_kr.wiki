@@ -1,0 +1,340 @@
+### 2025년 8월 4일 **(+추가 모드)**
+- **(기본 + 추가 모드)** 34UC 모드 v89 공식 버전을 반영했습니다. 이전부터 패치해와서 달라진 건 없습니다.
+- **(기본)** 이제 설치 파일에 34UC 모드를 포함했습니다.
+- (overhaul) Enlightenment Era for VP 모드의 업데이트를 반영했습니다.
+- Hokaths Proposals 모드의 업데이트를 반영하고 일부를 번역했습니다. (미완료)
+- 동물원(Zoo)과 동물원(Menagerie)을 동물원과 동물 전시관으로 수정했습니다.
+- 모드와 번역을 추가했습니다.
+  - CivSelection
+  - Longer Eras - Historic (v 8)
+  - Reforestation (v 9)
+  - VP Happiness notifications (v 1) KR
+  - Wonder Race (v 7) KR
+  - UI_CustomModScreen (현재 번역 불가)
+  - UI_SukMainMenu (현재 번역 불가)
+  - Really Advanced Setup (v 15) KR (번역 100% 완료)
+  - Gedemon's YnAEMP KR (번역 100% 완료)
+- 모드가 제외되었습니다.
+  - (n) Religious Victory KR: 충돌 및 실행 불가 버그
+  - (text) Promotion Overhaul for VP: 최신 패치를 반영하지 못 하고 내용 혼란
+
+***
+
+### 2025년 7월 22일 **(+추가 모드)**
+- More Right Click Shortcuts (v 1) 모드가 모드 충돌 문제로 제외됩니다.
+- 모드를 추가했습니다.
+  - (visual) Unit Scaling and Formation for VP (v 12) 모드를 추가했습니다.
+  - (n) Religious Victory KR 모드를 추가했습니다. (모드팩 제외)
+  - TreeSuccession (v 44) 모드를 추가했습니다.
+- 모드 일부를 번역했습니다.
+  - **(기본)** (over) More Unique Components for VP (v 88): 파이크병 -> 장창병
+  - Hokaths Proposals
+
+***
+
+### 2025년 7월 17일
+- 일부 남아있던 자연 불가사의를 자연경관으로 수정했습니다.
+- 쓰허위안, 시허위안, 사허위안으로 파편화 되있던 번역을 쓰허위안으로 일관되게 통일했습니다.
+- (over) More Unique Components for VP (v 88) 모드에 [몽골 아샤 버그 패치](https://forums.civfanatics.com/threads/3rd-and-4th-unique-components-for-vp-official-thread.631657/post-16842071)를 적용했습니다.
+
+***
+
+### 2025년 7월 16일 **(+추가 모드)**
+- 아래 모드들의 번역본을 원본 모드에 합쳐 Lua 파일 번역을 모드에서도 볼 수 있습니다.
+  - (ui) List Enhancements for VP KR
+  - Civic And Reform (v 22) KR
+  - Gedemon's YnAEMP KR
+  - JFD's Sovereignty for VP (v 15a) KR
+  - Really Advanced Setup (v 15) KR
+- JFD's Sovereignty for VP의 세계 이벤트 문구를 번역했습니다.
+- Really Advanced Setup에서 빠진 부분을 번역하고 스프링클을 무작위 자원으로 수정했습니다.
+- Gedemon's YnAEMP 모드의 번역을 완료했으며 modinfo 파일 엔트리 문구도 번역해 첫 화면도 번역되어 보입니다.
+- Wonder Planner에서 일부 빠진 부분을 번역하고 (Holy)를 (성지)로 번역했습니다.
+- 자연 불가사의라 표기 되던 부분을 자연경관으로 수정하였습니다.
+- (overhaul) Enlightenment Era for VP 모드 업데이트로 수정되었던 34UC의 추가 분량을 뒤늦게 발견해 번역했습니다.
+- 아직 (미국) 에서 ( 괄호 색상이 이상해지는 부분은 못 찾았습니다.
+
+***
+
+### 2025년 7월 15일 **(+추가 모드)**
+- Hokaths Proposals 모드 일부를 번역했습니다. (미완료)
+- 모드와 번역을 추가했습니다.
+  - More Right Click Shortcuts
+  - Route Planner for VP
+  - List Enhancements for VP (Lua 미번역, 모드팩 제외)
+  - Gedemon's YnAEMP (Lua 미번역, 모드팩 제외)
+  - Really Advanced Setup 모드를 추가했습니다. (Lua 미번역, 모드팩 제외)
+
+***
+
+### 2025년 7월 9일 **(+추가 모드)**
+- 모드와 번역을 추가했습니다.
+  - Civic And Reform (Lua 미번역)
+  - Counter-Reconnaissance
+  - Exploration Heritage
+  - Hokaths Proposals (미번역)
+- Counter-Reconnaissance 모드와 Recon Pay (Xtra2) Free ZoC (v 3) 모드는 함께 할 수 없기에 모드팩에서 Free ZoC는 제외했습니다.
+
+***
+
+### 2025년 7월 5일 **(+추가 모드)**
+- (6) Future Age for VP 모드에 빠진 번역을 추가했습니다.
+
+***
+
+### 2025년 7월 3일 **(+추가 모드)**
+- Even More Resources for Vox Populi UCS의 한국어가 안 나오던 문제를 고쳤습니다.
+- Upgrade All Units Button In Military Overview 모드를 Wake All and Upgrade All Units In Military Overview 모드로 교체하였습니다.
+- 이제 모두 업그레이드 버튼 옆에 모두 깨우기 버튼이 추가됩니다.
+- 이제 UCS 모드로 추가된 도시 국가에서도 바닐라 도시 국가에서와 같은 소리가 나옵니다.
+- Maritime Weather+ 모드를 추가했습니다. Maritime Battles에서 분리된 모드로 폭풍이라는 움직이는 기상 현상을 추가시켜주는 모드입니다.
+- Whale Battles 모드를 추가했습니다. Maritime Battles에 추가 예정인 모드로 고래를 사냥하는 포경을 할 수 있게 해주는 모드입니다.
+- Meaningful Colours 모드를 추가했습니다. 도시 국가 이름의 색깔을 구분하기 쉬운 가독성 높은 색깔로 바뀝니다.
+- Recon Pay 모드 11종을 추가했습니다. 정찰 유닛의 이동 능력을 강화하는 모드입니다.
+
+***
+
+### 2025년 7월 2일
+- 자연경관, 자연 경관, 자연 불가사의로 파편화된 번역을 자연경관으로 일관되게 통일했습니다.
+- Feature를 특성으로 잘못 번역한 것을 특징으로 바로잡았습니다.
+- **(+추가 모드)** (over) More Unique Components for VP (v 88) 모드의 일부 파일이 새로 재개된 (overhaul) Enlightenment Era for VP 모드 개발에 맞춰 모더들에 의해 수정된 것을 반영했습니다.
+
+***
+
+### 2025년 6월 28일
+- 세계 의회, 세계 대회로 혼용하던 용어를 세계 의회로 일관되게 변경하였습니다.
+- 추가 모드에서 마침내 한국어 미표시된 부분을 전부 해결했습니다.
+
+***
+
+### 2025년 6월 26일 **(+추가 모드)**
+- 모드 설치 파일 스크립트(ISS)에 빼먹은 (6) Future Age for VP 모드를 작성했습니다.
+- 한국어로 미표시되던 부분을 고치고 미번역된 부분을 번역했습니다.
+- World Congress Reformation (v 12) 모드가 영어로 나오는 문제를 해결했습니다.
+- JFD's Sovereignty for VP (v 15a) 모드 일부를 번역했으나, 영어로 나오는 문제는 해결하지 못 했습니다.
+
+***
+
+### 2025년 6월 24일 **(+추가 모드)**
+- 다음 모드를 추가했습니다.
+  - !Jarcast's Hidden Wonders (VP) KR (v 2) - 팀타님 번역
+  - (6) Future Age for VP
+  - (6) Future Age for VP INT (AI) - CAYM님 번역 기반 AI 번역
+  - (overhaul) More Wonders for VP
+  - (overhaul) More Wonders for VP INT (AI)
+  - (overhaul) Unique City States for VP
+  - (overhaul) Unique City States for VP KR (v 16) - molang님 번역
+  - (text) Promotion Overhaul for VP
+  - (text) Promotion Overhaul for VP INT (AI)
+  - Even More Resources for Vox Populi UCS (v 14)
+  - Even More Resources for Vox Populi UCS (v 14) INT
+  - JFD's Sovereignty for VP (v 15a)
+  - JFD's Sovereignty for VP (v 15a) INT
+  - Vox Populi's Bare Necessities (v 12)
+  - Vox Populi's Bare Necessities INT
+  - World Congress Reformation (v 12)
+  - World Congress Reformation INT
+
+### 2025년 6월 18일 **(+추가 모드)**
+- Even More Resources for Vox Populi UCS 모드가 추가되었습니다. (미번역)
+
+***
+
+### 2025년 6월 16일 **(+추가 모드)**
+- 설치 파일을 사용자 정의 설치가 가능하도록 수정했습니다.
+
+***
+
+### 2025년 6월 11일 **(+추가 모드)**
+- 추가 모드를 처음으로 배포합니다.
+- 다음 모드들이 추가되었습니다.
+  - (overhaul) Enhanced Air Warfare 4VP (v 1.9)
+  - (overhaul) Enhanced Air Warfare 4VP INT
+  - (overhaul) Enlightenment Era for VP
+  - (overhaul) Enlightenment Era for VP INT
+  - Better Lakes for Vox Populi (v 3)
+  - Better Lakes for Vox Populi INT
+- 모드팩에서 도시 국가가 나오지 않던 문제를 수정했습니다.
+
+***
+
+### 2025년 6월 6일
+- 모드팩 설치 파일에 같은 오류가 발견되어 새로 올렸습니다. 불편을 끼쳐드려 죄송합니다.
+
+***
+
+### 2025년 6월 5일
+- 압축 파일에 오류가 발견되어 모드팩을 새로 만들었습니다. 불편을 끼쳐드려 죄송합니다.
+
+***
+
+### 2025년 6월 1일
+- VP 4.22 업데이트에 따라 텍스트도 맞춰서 수정했습니다.
+
+***
+
+### 2025년 5월 31일 **(+추가 모드)**
+- 추가 모드 첫 테스트 버전을 만들었습니다.
+- 추가 모드에 포함된 모드:
+  - (1L) Community Patch INT
+  - (2L) Vox Populi INT
+  - (3aL) VP - EUI Compatibility Files INT
+  - (4aL) Squads for VP INT
+  - UI - Promotion Tree for VP
+  - (7) VP Community Events
+  - (7) VP Community Events INT
+  - (over) More Unique Components for VP (v 88)
+  - (overL) More Unique Components for VP (v 88) INT
+  - Vibrant Textures
+  - 문명메트로폴리스 문명5 2016 한글 보완패치 v2.4 (수정됨)
+  - (ui) Trade Opportunities for VP (v 23)
+  - (ui) Trade Opportunities for VP INT
+  - (ui) Wonder Planner For VP (v 14)
+  - (ui) Wonder Planner For VP INT
+  - Elephant Sound When Circus Built (v 1)
+  - InGame Editor+ (v 46)
+  - UI - Enhanced Rankings (v 13)
+  - UI - Enhanced Rankings INT
+  - UI - Improved City View (Vox Populi EUI) (v 20)
+  - UI - Improved City View (Vox Populi EUI) INT
+  - Upgrade All Units Button In Military Overview (v 2)
+  - Upgrade All Units Button In Military Overview INT
+
+***
+
+### 2025년 5월 30일
+- 모든 걸작의 제목과 내용을 번역 완료했습니다.
+- 몽골 칭기즈 칸 AI의 대사 중 의미가 정반대인 오역을 수정했습니다.
+- 모드팩 설치파일과 압축파일을 모드와 동일하게 업데이트를 완료했습니다. 불편을 끼쳐드려 죄송합니다.
+- 모드팩(압축 파일)에서 도시 국가가 안 보이던 문제를 수정했습니다. 불편을 끼쳐드려 죄송합니다.
+
+***
+
+### 2025년 5월 28일
+- 걸작 중 음악 제목들을 번역 완료했습니다.
+
+***
+
+### 2025년 5월 18일
+- 문메폴 한패에 포함된 IGE 번역을 최신 버전에 맞게 갱신하고 일부를 번역했습니다.
+- 상비군 세금 내용에서 이상하게 쓰인 U를 지웠습니다.
+- 기타 일부 파일의 번역을 매우 미약하게 수정했습니다.
+
+***
+
+### 2025년 5월 13일
+- 위인 이름 번역 모두 완료하고 걸작 일부를 번역했습니다.
+- 진급(승급)의 일부 번역을 수정했습니다.
+
+***
+
+### 2025년 5월 5일
+- 모드와 모드팩에 넣어야 할 빌드된 파일이 아니라, 엉뚱하게 빌드에 필요한 솔루션 파일을 넣었습니다.
+- 지금은 정상적으로 빌드된 모드를 다시 올렸습니다. 불편을 끼쳐드려 죄송합니다.
+
+***
+
+### 2025년 5월 3일 오후 9시 16분
+- 4.21.1 버전 업데이트를 반영했습니다.
+
+***
+
+### 2025년 5월 3일
+- NewEventText.xml: 인식되지 않는 {4_Turns}를 삭제하고, 원본에 맞게 10 턴으로 고쳤습니다.
+- CIV5HintText.xml: 문명메트로폴리스 한글패치에 내장된 모드 번역 파일에서 미번역된 부분을 번역했습니다.
+- 설치 프로그램 스크립트를 업데이트하고 투표 문명 이름 색상 패치를 따로하지 않고 아예 처음 설치할 때 고를 수 있게 바꿨습니다. (모드 한정)
+- 4월 초에 모드팩(압축 파일) 설치법 바꿔놓고 그 이후로 반영 안 해온 실수(...)를 해결했습니다. 불편을 끼쳐드려 죄송합니다.
+
+***
+
+### 2025년 4월 27일
+- VP 4.21 버전 업데이트를 반영하고 추가된 내용을 번역했습니다.
+
+***
+
+### 2025년 4월 17일
+- 배포처를 hyuckkim님의 깃허브 vp_kr 저장소 베타 분기로 바꿨습니다.
+- hyuckkim님께서 PR을 받기 힘드신 상황 같아 handanikr의 vp_kr 저장소 베타 분기로 다시 바꿨습니다.
+
+***
+
+### 2025년 4월 13일
+- 광범위한 정보(Extended Information)을 최대한 번역했습니다. (단, 모드팩만 가능합니다.)
+- 분대 설정 모드의 분대 기본 이름을 번역했습니다. (단, 모드팩만 가능합니다.)
+
+***
+
+### 2025년 4월 6일
+- 차르바그의 비정상적인 ] 를 제거했습니다.
+- 덜 바뀐 language_en_us를 language_ko_kr로 고쳤습니다.
+
+***
+
+### 2025년 4월 3일
+- 이제 모드팩도 설치 프로그램을 이용할 수 있습니다.
+
+***
+
+### 2025년 4월 2일
+- 문명메트로폴리스 한국어 패치를 최신 버전에서 기존 hyuckkim님이 쓰던 버전으로 롤백했습니다.
+- 번역된 NewCivilizationText.xml 파일이 올바르게 인식 됩니다.
+- 모드 설치 파일 선택지의 투표에서 문명 색상을 없애는 메뉴가 다시 돌아왔습니다.
+- 34UC의 드루이드교, 더미 파일인 요새와 수구바의 번역을 추가했습니다.
+- 모드팩에도 hyuckkim님이 쓰던 문메폴 한국어 패치를 내장하고 문명 색상 없애는 패치도 함께 동봉되었습니다.
+- 모드팩(압축 파일) 설치법에 변동 사항이 생겼습니다.
+
+***
+
+### 2025년 3월 31일
+- 대형항공모함의 문명당 갯수 제한을 2개로 올바르게 고쳤습니다.
+- 야사 제정과 나일강 수위계의 비정상적인 ] 를 제거했습니다.
+
+***
+
+### 2025년 3월 28일
+- 4.20.2 버전에 맞춰 업데이트를 했습니다.
+- Created by: 를 번역했습니다.
+- 겸헝치를 경험치로 고쳤습니다.
+
+***
+
+### 2025년 3월 25일
+- 이 때 부터 모드와 모드팩을 함께 배포하기 시작한 현재 보시는 글이 작성되었습니다.
+
+***
+
+### 2025년 3월 18일
+- VP 4.20.1 핫픽스를 반영하고 모드팩 생성시 자동 생성되는 InGame.lua 파일을 삭제했습니다.
+
+***
+
+### 2025년 3월 9일
+- VP 4.20 업데이트를 반영했습니다.
+- CAYM님의 34UC 번역본을 오직 34UC 번역에만 충실하도록 수정했습니다.
+
+***
+
+### 2025년 3월 7일
+- 43 Civ Vox Populi를 추가시 제대로 작동하지 않고 도시국가가 나오지 않는 문제가 있어 제외했습니다.
+- hyuckkim님의 3월 6일자 추가 번역을 반영했습니다.
+
+***
+
+### 2025년 3월 6일
+- hyuckkim님의 한국어 패치를 4.19.1 버전에 맞춰 구조를 변경하였습니다. 즉, 4.19.1 버전이 되었습니다.
+- 이에 따라 달라진 수치도 일부 수정하였으며 hyuckkim님께서 제 실수(...)를 바로 잡아주시고 일부 미번역된 부분을 번역해주셨습니다.
+- 기존 3rd and 4th Unique Components(이하 34uc)모드의 버그를 고치고 한국어 패치를 추가한 CAYM님의 모드를 합쳤습니다.
+
+***
+
+### 2025년 3월 2일
+- (1L) Community Patch INT 모드의 파일 구조를 원본 VP 모드와 같게 변경되었습니다.
+- 파일 내부의 코드 순서를 원본 VP 모드와 같게 변경되었습니다.
+- 부자연스러운 번역 및 누락된 코드 수정되었습니다.
+- 이 변경점은 hyuckkim님께서 작성하신 내용을 토대로 쓰여졌습니다.
+
+***
+
+### 2025년 2월 23일
+- VP 모드 4.19.1 버전과 VP 모드 4.15.2 버전의 한글 패치를 합쳐 모드팩을 만들었습니다.
+- 이 실험적인 모드팩이 2025년 부터 다시 재개된 VP 한국어 모드 제작의 발단이 되었습니다.
