@@ -137,7 +137,7 @@
 
 ***
 
-### 2025년 6월 18일 **(+추가 모드)**
+### [2025년 6월 18일](https://github.com/handanikr/vp_modmods_kr/releases/tag/4.22) **(+추가 모드)**
 - Even More Resources for Vox Populi UCS 모드가 추가되었습니다. (미번역)
 
 ***
@@ -170,12 +170,12 @@
 
 ***
 
-### 2025년 6월 1일
+### [2025년 6월 1일](https://github.com/handanikr/vp_modmods_kr/releases/tag/4.22)
 - VP 4.22 업데이트에 따라 텍스트도 맞춰서 수정했습니다.
 
 ***
 
-### 2025년 5월 31일 **(+추가 모드)**
+### [2025년 5월 31일](https://github.com/handanikr/vp_modmods_kr/releases/tag/4.21.1) **(+추가 모드)**
 - 추가 모드 첫 테스트 버전을 만들었습니다.
 - 추가 모드에 포함된 모드:
   - (1L) Community Patch INT
