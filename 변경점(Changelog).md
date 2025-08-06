@@ -1,3 +1,11 @@
+[2025년 8월 6일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=423523) **(+추가 모드)**
+- !Jarcast's Hidden Wonders (VP) (v 2) 모드의 창덕궁 이미지를 못 찾는 버그가 원본 모드의 업데이트로 해결되었습니다.
+- !Jarcast's Hidden Wonders (VP) (v 2) 모드의 번역을 자체 번역으로 교체하였습니다.
+- Hokaths Proposals 모드는 번역이 완료될 때까지 제외하기로 하였습니다. 불편을 끼쳐드려 죄송합니다.
+- 오스트리아 고유 건물 커피하우스와 카페의 중복 문제는 다음 번에 고치도록 하겠습니다.
+
+***
+
 ### [2025년 8월 4일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=423353) **(+추가 모드)**
 - **(기본 + 추가 모드)** 34UC 모드 v89 공식 버전을 반영했습니다. 이전부터 패치해와서 달라진 건 없습니다.
 - **(기본)** 이제 설치 파일에 34UC 모드를 포함했습니다.
