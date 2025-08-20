@@ -39,7 +39,7 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 (ui) Trade Opportunities for VP INT  
 이름 처럼 교역과 관련된 UI를 외교 버튼에 함께 추가해주는 모드입니다. 각종 자원들의 거래 현황을 한 눈에 볼 수 있게 해줍니다.  
 
-[(ui) Wonder Planner For VP (v 14)](https://forums.civfanatics.com/threads/wonder-planner-for-vp.636588/) KR  
+[(ui) Wonder Planner For VP](https://forums.civfanatics.com/threads/wonder-planner-for-vp.636588/) KR  
 게임 우측 상단에 불가사의 계획서 버튼을 추가해주는 모드입니다. 불가사의가 어느 도시에 지어졌는지 볼 수 있습니다. 만나지 못 한 문명의 경우 물음표로 뜹니다.  
 
 [Elephant Sound When Circus Built (v 1)](https://forums.civfanatics.com/threads/elephant-sound-when-circus-built.690742/))  
@@ -239,29 +239,69 @@ Recon Pay (Xtra2) Free ZoC (v 3) INT
 ***
 
 ### 아직 포함되지 않은 미번역 모드  
-[(7a) VP Events Overhaul (Expansion Pack system) (v 2.1)](https://forums.civfanatics.com/threads/7a-vp-events-overhaul-expansion-pack-system.688052/)  
-VP 커뮤니티 이벤트 모드를 오버홀하는 모드입니다.  
-※ 최신 VP와 호환되지 않는다는 보고가 있습니다.  
+[!Jarcast's Cities of Marble for VP (v 3)](https://forums.civfanatics.com/threads/jarcasts-cities-of-marble-for-vp.688025/)  
+!Jarcast's Cities of Marble for VP (v 3) INT  
 
 [(8) Events and Decisions (CBO) (v 14)](https://forums.civfanatics.com/threads/cbp-events-and-decisions-compatibility.562935/post-16644437)  
 도덕적 가치관에 따른 결정과 정착 이벤트를 추가해주는 모드입니다.  
+
+[(game) Capture+++ (v 5)](https://forums.civfanatics.com/threads/capture.636764/)  
+
+[(n) Subterfuge](https://forums.civfanatics.com/threads/hokaths-changes.690601/#post-16629797)  
 
 [(ui) City-States Leaders for VP](https://forums.civfanatics.com/threads/city-states-leaders-for-vp.636763/)  
 도시 국가에 지도자 초상화를 추가해주는 모드입니다.  
 ※ 비영어판 문명 5 한정으로 오류가 발생하는 문제가 있습니다.  
 
-[Jarcast's Bigger Huge Map for Communitu_79a (v 5)](https://forums.civfanatics.com/threads/bigger-huge-maps-for-communitu_79a.685239/)  
-커뮤니투 지도의 거대한 버전을 만들어주는 모드입니다.  
+[_Named Ethnic Units_ (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
+
+[Continental Drift (v 3)](https://forums.civfanatics.com/resources/continental-drift-map-script.32429/)  
+Continental Drift (v 3) INT  
 
 [Historical Religions Complete (BNW or GK) (v 45)](https://forums.civfanatics.com/resources/historical-religions-complete-bnw-or-gk.23172/)  
 종교를 추가해주는 모드입니다.  
 
-[NavalMod(v3)](https://forums.civfanatics.com/threads/naval-capital-units-for-vp.698803/)  
-더 많은 해상 유닛을 추가해주는 모드입니다.
+[Horem's Aloe Vera bonus resource (v 4)](https://forums.civfanatics.com/threads/aloe-vera-bonus-resource.687565/)  
+Horem's Aloe Vera bonus resource (v 4) INT  
+
+[Jarcast & Hokath's Additional Luxuries (v 3)](https://forums.civfanatics.com/threads/additional-luxury-resources-for-vp.692236/)  
+Jarcast & Hokath's Additional Luxuries (v 3) INT  
+
+[Jarcast's Pikeman Tweak (v 2)](https://forums.civfanatics.com/resources/jarcasts-pikeman-tweak-vp.31459/)  
+Jarcast's Pikeman Tweak (v 2) INT  
+
+[Jarcast's Bigger Huge Map for Communitu_79a (v 5)](https://forums.civfanatics.com/threads/bigger-huge-maps-for-communitu_79a.685239/)  
+커뮤니투 지도의 거대한 버전을 만들어주는 모드입니다.  
+
+[Large Minimap for VP wth EUI only (v 1)](https://forums.civfanatics.com/threads/large-minimap.698379/)  
+
+[Misc Tweaks for VP (v 4.10)](https://forums.civfanatics.com/threads/misc-tweaks-for-vp.677688/)  
+Misc Tweaks for VP (v 4.10) INT  
+
+[NavalMod(v5)](https://forums.civfanatics.com/threads/naval-capital-units-for-vp.698803/)  
+더 많은 해상 유닛을 추가해주는 모드입니다.  
+
+[New Beliefs Mods](https://forums.civfanatics.com/threads/pineappledan-hungryforfood-recursives-new-beliefs.656517/)  
+
+[Pontoon Bridges for VP (v 2)](https://forums.civfanatics.com/threads/pontoon-bridges-for-vp.643784/)  
+Pontoon Bridges for VP (v 2) INT  
+
+[Quick Animations (v 1)](https://forums.civfanatics.com/threads/qol-quick-animations.698538/)  
+
+[Religion - Permanent Pantheons (v 1)(https://forums.civfanatics.com/threads/religion-permanent-pantheons.670446/)  
+
+[TorpedoBoat (v19)](https://forums.civfanatics.com/threads/torpedo-boat-for-vp.697405/)  
+TorpedoBoat (v19) INT  
+
+[Worker Mountaineering (v 3)](https://forums.civfanatics.com/threads/worker-mountaineering.630237/#post-16832854)  
+Worker Mountaineering (v 3) INT  
 
 ***
 
 ### 영구 제외된 모드  
+[(7a) VP Events Overhaul (Expansion Pack system) (v 2.1)](https://forums.civfanatics.com/threads/7a-vp-events-overhaul-expansion-pack-system.688052/)  
+VP 커뮤니티 이벤트 모드를 오버홀하는 모드입니다. 최신 VP와 호환되지 않는 문제로 제외 되었습니다.  
+
 [(n) Religious Victory](https://forums.civfanatics.com/threads/religious-victory.689729/)  
 종교 승리를 추가해주는 모드입니다. 번역까지 끝마쳤지만, 게임이 아예 진행 불가능한 문제가 있어 제외되었습니다.  
 
