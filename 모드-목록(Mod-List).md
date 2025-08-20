@@ -288,7 +288,7 @@ Pontoon Bridges for VP (v 2) INT
 
 [Quick Animations (v 1)](https://forums.civfanatics.com/threads/qol-quick-animations.698538/)  
 
-[Religion - Permanent Pantheons (v 1)(https://forums.civfanatics.com/threads/religion-permanent-pantheons.670446/)  
+[Religion - Permanent Pantheons (v 1)(https://forums.civfanatics.com/threads/religion-permanent-pantheons.670446/)]  
 
 [TorpedoBoat (v19)](https://forums.civfanatics.com/threads/torpedo-boat-for-vp.697405/)  
 TorpedoBoat (v19) INT  
