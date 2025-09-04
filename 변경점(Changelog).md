@@ -4,7 +4,6 @@
 - 오스트리아 고유 건물 이름을 커피하우스로 수정하고 중복되던 계몽 시대의 건물을 카페로 수정하였습니다.
 - (ui) Wonder Planner For VP 모드를 v15로 업데이트하고 추가된 번역을 갱신하였습니다.
 - MoonJIT을 적용하는 .dll 파일을 추가했습니다. 단, 본인의 선택에 따라 설치유무를 선택하도록 해놓았습니다.
-
 - 모드와 번역을 추가했습니다.
   - !Jarcast's Volcanoes for VP (v 7)
   - (game) Capture+++ (v 5)
@@ -50,7 +49,6 @@
   - UI - Summary Clock (v 11) (모드팩 불가)
   - Worker Mountaineering (v 3)
   - World of Lore - DragonFable (v 1) (추가 지도)
-
 - 지도를 추가했습니다.
   - 300 B.C. Century - Diadochi Wars
   - 1100 A.D. Century - Viking Terror
