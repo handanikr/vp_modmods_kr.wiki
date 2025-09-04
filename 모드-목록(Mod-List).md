@@ -54,6 +54,9 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 [InGame Editor+ (v 46)](https://forums.civfanatics.com/threads/ingame-editor-for-vp.679650/)  
 VP용 인게임 에디터입니다. 게임 내의 온갖 요소들을 추가, 수정, 삭제 할 수 있는 모드로 모더들이 테스트를 위해 많이 쓰지만 유저들도 이용합니다. 싱글용 핵취급을 받기도 합니다. 번역은 문메폴 패치에 통합되어 있습니다.  
 
+[Large Minimap for VP wth EUI only (v 1)](https://forums.civfanatics.com/threads/large-minimap.698379/)  
+미니맵의 크기를 더 크게 늘려줍니다. 사용자 정의 설치로 가능합니다.
+
 [Longer Eras - Historic (v 8)](https://steamcommunity.com/sharedfiles/filedetails/?id=220412890)  
 Longer Eras - Historic (v 8) INT  
 역사적 이라는 새로운 시대를 만듭니다. 일반 시대 속도를 기반으로 기술에 필요한 과학 요구를 300% 늘려 마라톤과 비슷한 수준으로 만들어줍니다.
@@ -446,9 +449,6 @@ Hokath님이 제작한 모드들의 집합체로 일부 국가, 기업, 트리, 
 
 [Jarcast's Bigger Huge Map for Communitu_79a (v 5)](https://forums.civfanatics.com/threads/bigger-huge-maps-for-communitu_79a.685239/)  
 커뮤니투 지도의 거대한 버전을 만들어주는 모드입니다.  
-
-[Large Minimap for VP wth EUI only (v 1)](https://forums.civfanatics.com/threads/large-minimap.698379/)  
-미니맵의 크기를 더 크게 늘려줍니다.  
 
 [Monopoly Buildings for Vox Populi (v 3.5)](https://forums.civfanatics.com/threads/monopoly-buildings.659844/)  
 자원에 대한 독점권을 얻으면 잠금 해제되는 여러 개의 새로운 건물을 추가합니다.  
