@@ -1,3 +1,54 @@
+### [2025년 9월 4일]() **(+추가 모드)**
+- (6) Future Age for VP 모드의 최신 베타 3 버전을 적용하였습니다.
+- 구버전 (6) Future Age for VP 모드를 최신 버전으로 교체해 지뢰해역으로 정상적으로 표기됩니다.
+- 오스트리아 고유 건물 이름을 커피하우스로 수정하고 중복되던 계몽 시대의 건물을 카페로 수정하였습니다.
+- (ui) Wonder Planner For VP 모드를 v15로 업데이트하고 추가된 번역을 갱신하였습니다.
+- 모드와 번역을 추가했습니다.
+  - !Jarcast's Volcanoes for VP (v 7)
+  - (game) Capture+++ (v 5)
+  - (ui) Wonder Planner For VP KR
+  - _Named Ethnic Units_ (v 600)
+  - Auto-Sell Buildings (v 1)
+  - Continental Drift (v 3)
+  - Global Warming (v 7)
+  - Horem's Aloe Vera bonus resource (v 4)
+  - Jarcast & Hokath's Additional Luxuries (v 3)
+  - Jarcast's Extraction Outpost (v 3)
+  - Jarcast's Pikeman Tweak (v 2)
+  - Landmines for BNW (v 3)
+  - Mechanized Infantry with Soldiers, Resized (v 2)
+  - Misc Tweaks for VP (v 4.10)
+  - Mojave Wasteland - Fallout New Vegas (v 101)
+  - Music Changer (v 2)
+  - Notification Settings (v 1)
+  - Pontoon Bridges for VP (v 2)
+  - Quick Animations (v 1)
+  - Religion - Permanent Pantheons (v 1)
+  - Sukritact's Civ VI Style City Names (v 1)
+  - UI - Antiquity Site Tooltips (v 5)
+  - UI - Auto Map Pins (v 4)
+  - UI - City Happiness (v 17)
+  - UI - City Production (v 15)
+  - UI - City Religions (v 4)
+  - UI - Diplomacy Log (v 3)
+  - UI - Gold Alerts (v 10)
+  - UI - Horizontal Leaders' Portraits for VP (v2.1) (모드팩 불가)
+  - UI - Map Pins (v 17)
+  - UI - No Auto-Embark Workers (v 7)
+  - UI - Notify Exit Resistance (v 1)
+  - UI - Overlay Barbarians (v 8) (모드팩 불가)
+  - UI - Overlay City Limits (v 8) (모드팩 불가)
+  - UI - Overlay Continents (v 8) (모드팩 불가)
+  - UI - Overlay Harbours And Airports (v 1) (모드팩 불가)
+  - UI - Overlay Luxuries (v 3) (모드팩 불가)
+  - UI - Overlay Resources (v 11) (모드팩 불가)
+  - UI - Overlay Road And Rail (v 9) (모드팩 불가)
+  - UI - Overlay Unimproved Tiles (v 1) (모드팩 불가)
+  - UI - Overlay Wonders (v 7) (모드팩 불가)
+  - UI - Summary Clock (v 11) (모드팩 불가)
+  - Worker Mountaineering (v 3)
+  - World of Lore - DragonFable (v 1)
+
 ### [2025년 8월 6일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=423523) **(+추가 모드)**
 - !Jarcast's Hidden Wonders (VP) (v 2) 모드의 창덕궁 이미지를 못 찾는 버그가 원본 모드의 업데이트로 해결되었습니다.
 - !Jarcast's Hidden Wonders (VP) (v 2) 모드의 번역을 자체 번역으로 교체하였습니다.
