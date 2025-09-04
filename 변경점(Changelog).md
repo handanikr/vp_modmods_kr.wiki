@@ -3,6 +3,8 @@
 - 구버전 (6) Future Age for VP 모드를 최신 버전으로 교체해 지뢰해역으로 정상적으로 표기됩니다.
 - 오스트리아 고유 건물 이름을 커피하우스로 수정하고 중복되던 계몽 시대의 건물을 카페로 수정하였습니다.
 - (ui) Wonder Planner For VP 모드를 v15로 업데이트하고 추가된 번역을 갱신하였습니다.
+- MoonJIT을 적용하는 .dll 파일을 추가했습니다. 단, 본인의 선택에 따라 설치유무를 선택하도록 해놓았습니다.
+
 - 모드와 번역을 추가했습니다.
   - !Jarcast's Volcanoes for VP (v 7)
   - (game) Capture+++ (v 5)
@@ -18,7 +20,7 @@
   - Landmines for BNW (v 3)
   - Mechanized Infantry with Soldiers, Resized (v 2)
   - Misc Tweaks for VP (v 4.10)
-  - Mojave Wasteland - Fallout New Vegas (v 101)
+  - Mojave Wasteland - Fallout New Vegas (v 101) (추가 지도)
   - Music Changer (v 2)
   - Notification Settings (v 1)
   - Pontoon Bridges for VP (v 2)
@@ -47,7 +49,23 @@
   - UI - Overlay Wonders (v 7) (모드팩 불가)
   - UI - Summary Clock (v 11) (모드팩 불가)
   - Worker Mountaineering (v 3)
-  - World of Lore - DragonFable (v 1)
+  - World of Lore - DragonFable (v 1) (추가 지도)
+
+- 지도를 추가했습니다.
+  - 300 B.C. Century - Diadochi Wars
+  - 1100 A.D. Century - Viking Terror
+  - 1300 A.D. Century - Occidental Crusade
+  - 1600 A.D. Century - Age of Discovery
+  - 1800 A.D. Century - Colonial Empires
+  - 1900 A.D. Century - Industrial Revolution
+  - 1942 A.D. - World War II
+  - Final Pocket
+  - Kyrat
+  - Milae Pangea v6
+  - Milae's Map v14
+  - TBBMap
+  - Vornord
+  - World(Empty)
 
 ***
 
