@@ -99,6 +99,9 @@ UI - Enhanced Rankings INT
 [UI - Gold Alerts (v 10)](https://www.picknmixmods.com/mods/CivV/UI/Gold%20Alerts.html)  
 일정 금액의 골드에 도달하면 알림 메시지를 띄우도록 설정할 수 있게 해줍니다.  
 
+[UI - Horizontal Leaders' Portraits for VP (v2.1)](https://forums.civfanatics.com/resources/ui-horizontal-leaders-portraits-for-vp.32497/)  
+화면 오른쪽의 지도자 초상화를 가로로 배치해줍니다.  
+
 [UI - Improved City View (Vox Populi EUI) (v 20)](https://forums.civfanatics.com/threads/ui-improved-city-view-vox-populi-with-eui.627067/post-16473637)
 UI - Improved City View (Vox Populi EUI) INT  
 34UC 다음으로 VP 채용설이 나오고 있는 도시 화면을 개선해주는 모드로 걸작, 위인 미터, 건물 관리, 특히 전문가 때문에 많은 분들이 필수라고 여기는 모드입니다.  
@@ -196,7 +199,7 @@ More Wonder와는 별개의 모드로 함께 사용 가능한 불가사의 추�
 [(visual) Unit Scaling and Formation for VP (v 12)](https://forums.civfanatics.com/resources/unit-scaling-and-formation-for-vp.30045/)  
 유닛의 비율과 배치를 현실적으로 바꿔주는 모드입니다.  
 
-[_Named Ethnic Units_ (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
+[=Named Ethnic Units= (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
 각 문명의 역사적, 문화적 정체성을 반영하도록 43개 문명의 250개 이상의 고유 유닛 디자인과 이름을 개선합니다.  
 
 [Better Lakes for Vox Populi (v 3)](https://forums.civfanatics.com/threads/better-lakes-for-vp.662230/post-16776196)  
@@ -364,6 +367,50 @@ Recon Pay (Xtra2) Free ZoC (v 3) INT
 이동 중에 통제 구역(ZOC)를 무시합니다.  
 ※ Counter-Reconnaissance 모드와 같이 사용할 수 없어 모드팩에서 제외됩니다.  
 
+[UI - Horizontal Leaders' Portraits for VP (v2.1)](https://forums.civfanatics.com/resources/ui-horizontal-leaders-portraits-for-vp.32497/)  
+화면 오른쪽의 지도자 초상화를 가로로 배치해줍니다.  
+※ 모드팩에서 작동하지 않아 제외됩니다.  
+
+[UI - Overlay Barbarians (v 8)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Barbarians.html)  
+전략 시점에서 강조 활성화로 야만인을 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Overlay City Limits (v 8)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20City%20Limits.html)  
+전략 시점에서 강조 활성화로 도시 건설 제한 범위를 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Overlay Continents (v 8)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Continents.html)  
+전략 시점에서 강조 활성화로 지형 타일의 종류를 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Overlay Harbours And Airports (v 1)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Harbours%20And%20Airports.html)  
+전략 시점에서 강조 활성화로 항구와 공항을 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Overlay Luxuries (v 3)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Luxuries.html)  
+전략 시점에서 강조 활성화로 선택한 각 사치 자원을 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Overlay Resources (v 11)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Resources.html)  
+전략 시점에서 강조 활성화로 선택한 각 자원을 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Overlay Road And Rail (v 9)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Road%20And%20Rail.html)  
+전략 시점에서 강조 활성화로 도로와 철도를 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Overlay Unimproved Tiles (v 1)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Unimproved%20Tiles.html)  
+전략 시점에서 강조 활성화로 시설이 건설되지 않은 타일을 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Overlay Wonders (v 7)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Wonders.html)  
+전략 시점에서 강조 활성화로 불가사의를 볼 수 있게 해줍니다.  
+※ 미니맵이 없어지는 문제로 모드팩에서 제외됩니다.  
+
+[UI - Summary Clock (v 11)](https://www.picknmixmods.com/mods/CivV/UI/Summary%20Clock.html)  
+화면 상단에 시계를 표시해줍니다.  
+※ 시계가 표시되지 않고 UI가 망가지기에 모드팩에서 제외됩니다.  
+
 ***
 
 ### 아직 포함되지 않은 미번역 모드  
@@ -390,9 +437,6 @@ Hokath님이 제작한 모드들의 집합체로 일부 국가, 기업, 트리, 
 커뮤니투 지도의 거대한 버전을 만들어주는 모드입니다.  
 
 [Large Minimap for VP wth EUI only (v 1)](https://forums.civfanatics.com/threads/large-minimap.698379/)  
-
-[Misc Tweaks for VP (v 4.10)](https://forums.civfanatics.com/threads/misc-tweaks-for-vp.677688/)  
-Misc Tweaks for VP (v 4.10) INT  
 
 [NavalMod(v5)](https://forums.civfanatics.com/threads/naval-capital-units-for-vp.698803/)  
 더 많은 해상 유닛을 추가해주는 모드입니다.  
