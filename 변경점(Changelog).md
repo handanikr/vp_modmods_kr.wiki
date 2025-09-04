@@ -49,6 +49,8 @@
   - Worker Mountaineering (v 3)
   - World of Lore - DragonFable (v 1)
 
+***
+
 ### [2025년 8월 6일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=423523) **(+추가 모드)**
 - !Jarcast's Hidden Wonders (VP) (v 2) 모드의 창덕궁 이미지를 못 찾는 버그가 원본 모드의 업데이트로 해결되었습니다.
 - !Jarcast's Hidden Wonders (VP) (v 2) 모드의 번역을 자체 번역으로 교체하였습니다.
