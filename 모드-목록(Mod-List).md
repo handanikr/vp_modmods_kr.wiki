@@ -431,6 +431,9 @@ Recon Pay (Xtra2) Free ZoC (v 3) INT
 [Animations and Effects](https://forums.civfanatics.com/threads/danrells-civ5-units-thread.465145/)  
 유닛의 애니메이션과 그래픽 효과를 개선하는 모드입니다.  
 
+[City States Evolved (v 3)](https://steamcommunity.com/sharedfiles/filedetails/?id=505858208)  
+도시국가도 일반 문명처럼 개척자로 확장을 할 수 있게 해줍니다.  
+
 [Hex Conquer VP (v 7)](https://forums.civfanatics.com/threads/hex-conquer-borders-only.657531/page-4#post-16722875)
 육각 타일 경계에 대한 여러 규칙들을 바꿔주는 모드입니다.
 
