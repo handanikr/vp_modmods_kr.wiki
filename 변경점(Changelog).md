@@ -17,6 +17,7 @@
   - Jarcast's Extraction Outpost (v 3)
   - Jarcast's Pikeman Tweak (v 2)
   - Landmines for BNW (v 3)
+  - Large Minimap for VP wth EUI only (v 1)
   - Mechanized Infantry with Soldiers, Resized (v 2)
   - Misc Tweaks for VP (v 4.10)
   - Mojave Wasteland - Fallout New Vegas (v 101) (추가 지도)
