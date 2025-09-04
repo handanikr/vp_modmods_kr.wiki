@@ -26,6 +26,9 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 [UI - Promotion Tree for VP](https://forums.civfanatics.com/threads/ui-promotion-tree-for-vp.690546/)  
 게임에서 우측 상단 메뉴에 승급 트리를 보여주는 버튼을 추가해주는 모드입니다. 원본 모드에 한국어를 추가하는 수정을 했습니다. 더 이상 관리하는 사람이 없어 VP에서 분리된 모드로 실제 트리와 맞지 않더라도 고쳐질 계획은 없기에 참고만 하세요.  
 
+[Faster Turn Processing](https://steamcommunity.com/sharedfiles/filedetails/?id=2625109123)  
+한 때 VP에 포함되었다가 제외되었던 LuaJIT의 포크된 버전인 MoonJIT를 문명 5에 적용하는 .dll 파일입니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1) 이를 통해 문명 5 내에서 Lua 언어와 관련된 부분의 성능을 향상시켜 줍니다. 대표적으로 턴렉을 줄여줍니다. 다만, 이것이 강제로 MoonJIT을 적용해 오류의 원인이 되기도 해서 선택에 따라 설치할 수 있게 하였습니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1)  
+
 ***
 
 ### VP용 편의성 모드  
@@ -42,6 +45,9 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 [(ui) Wonder Planner For VP](https://forums.civfanatics.com/threads/wonder-planner-for-vp.636588/) KR  
 게임 우측 상단에 불가사의 계획서 버튼을 추가해주는 모드입니다. 불가사의가 어느 도시에 지어졌는지 볼 수 있습니다. 만나지 못 한 문명의 경우 물음표로 뜹니다.  
 
+[Auto-Sell Buildings (v 1)](https://steamcommunity.com/sharedfiles/filedetails/?id=3420312446)  
+도시를 불태우기로 선택하면 자동으로 건물들을 팔아 주는 모드입니다.  
+
 [Elephant Sound When Circus Built (v 1)](https://forums.civfanatics.com/threads/elephant-sound-when-circus-built.690742/))  
 서커스 건설이 완성되었을 때 코끼리 울음소리가 나도록 해주는 단순하지만 직관적인 모드입니다.  
 
@@ -51,6 +57,15 @@ VP용 인게임 에디터입니다. 게임 내의 온갖 요소들을 추가, �
 [Longer Eras - Historic (v 8)](https://steamcommunity.com/sharedfiles/filedetails/?id=220412890)  
 Longer Eras - Historic (v 8) INT  
 역사적 이라는 새로운 시대를 만듭니다. 일반 시대 속도를 기반으로 기술에 필요한 과학 요구를 300% 늘려 마라톤과 비슷한 수준으로 만들어줍니다.
+
+[Music Changer (v 2)](https://steamcommunity.com/sharedfiles/filedetails/?id=173203949)  
+게임 중 음악을 바꿀 수 있게 해주는 모드로 안타깝게도 개발이 멈춰 무작위로 변경만 가능한 상태입니다.  
+
+[Notification Settings (v 1)](https://forums.civfanatics.com/threads/qol-notification-settings.688500/)  
+즉각 반영되는 산출량 알림들을 켜고 끄게 설정할 수 있게 해주는 모드입니다.  
+
+[Quick Animations (v 1)](https://forums.civfanatics.com/threads/qol-quick-animations.698538/)  
+빠른 이동을 활성화한 상태에서 플레이할 때 외교관, 선교사 및 위인의 애니메이션을 꺼주는 모드입니다.  
 
 [Quick Turns (v 10)](https://steamcommunity.com/sharedfiles/filedetails/?id=220250184)  
 이미 다들 많이 쓰시는 퀵턴 모드입니다. AI의 턴 동안 빠른 이동/전투를 할 수 있게 해 특히 AI 차례를 지켜보는 시간을 줄여줍니다. 역시나 번역은 문메폴 패치에 통합되어 있습니다.  
@@ -92,9 +107,15 @@ Wake All and Upgrade All Units In Military Overview (v 1) (INT)
 [!Jarcast's Hidden Wonders (VP) KR (v 2)](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=418755)  
 More Wonder와는 별개의 모드로 함께 사용 가능한 불가사의 추가 모드입니다. 팀타님이 원본을 수정해서 만드셨기에 별도의 [원본 모드](https://forums.civfanatics.com/threads/jarcasts-hidden-wonders-for-vp.698137/)를 요구하지 않습니다.  
 
-[(6) Future Age for VP](https://forums.civfanatics.com/threads/future-age-for-vp.675470/)  
-(6) Future Age for VP INT (AI)
-시대가 미래로 갈수록 문명 5에서도 VP에서도 다소 부실하다는 평이 많은데 이를 보완해주는 여러 다른 게임의 지적재산권이 활용된 미래 시대를 추가해주는 모드입니다. 이 또한 [CAYM님의 미래 시대 한국어 모드](https://cafe.naver.com/civilization4/289556) 를 기반으로 번역했으며 구글 Gemini Pro 2.5 AI를 학습시켜 번역을 했습니다. 단, 미래 모드는 CAYM님이 수정한 버전이 아닌 원본 모드를 그대로 사용했습니다.  
+[!Jarcast's Volcanoes for VP (v 7)](https://forums.civfanatics.com/threads/volcanoes-for-vp.689150/)  
+!Jarcast's Volcanoes for VP (v 7) INT  
+화산과 함께 관련된 요소들을 추가해주는 모드입니다.  
+
+[(6) Future Age for VP](https://cafe.naver.com/civilization4/290576)  
+시대가 미래로 갈수록 문명 5에서도 VP에서도 다소 부실하다는 평이 많은데 이를 보완해주는 미래 시대를 추가해주는 모드입니다.
+
+[(game) Capture+++ (v 5)](https://forums.civfanatics.com/threads/capture.636764/)  
+개척자, 위인(+고유 위인), 외교, 종교 유닛, 우주선 부품도 포획할 수 있게 해주는 모드입니다.  
 
 [(overhaul) Enhanced Air Warfare 4VP (v 1.9)](https://forums.civfanatics.com/threads/enhanced-air-warfare-4vp.656114/)  
 (overhaul) Enhanced Air Warfare 4VP INT  
@@ -115,12 +136,18 @@ More Wonder와는 별개의 모드로 함께 사용 가능한 불가사의 추�
 [(visual) Unit Scaling and Formation for VP (v 12)](https://forums.civfanatics.com/resources/unit-scaling-and-formation-for-vp.30045/)  
 유닛의 비율과 배치를 현실적으로 바꿔주는 모드입니다.  
 
+[_Named Ethnic Units_ (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
+각 문명의 역사적, 문화적 정체성을 반영하도록 43개 문명의 250개 이상의 고유 유닛 디자인과 이름을 개선합니다.  
+
 [Better Lakes for Vox Populi (v 3)](https://forums.civfanatics.com/threads/better-lakes-for-vp.662230/post-16776196)  
 Better Lakes for Vox Populi INT  
 호수의 용도를 좀 더 늘려주는 모드로 호수가 민물 호수와 염호(소금 호수)로 나뉘고 이에 따라 다른 자원(물고기, 민물고기)이 나옵니다. hyuckkim님의 번역을 최신 버전에 맞게 수정했습니다. 
 
 [Civic And Reform (v 22)](https://forums.civfanatics.com/threads/civics-and-reforms.568603/) KR  
 정책을 바꿔가며 문명의 방향성을 조정해 지지와 저항, 그리고 외교적 영향을 받게 됩니다.  
+
+[Continental Drift (v 3)](https://forums.civfanatics.com/resources/continental-drift-map-script.32429/)  
+대륙, 프랙탈, 군도 지도를 혼합한 것과 유사한 지도를 생성해줍니다.  
 
 [Counter-Reconnaissance (v 44)](https://forums.civfanatics.com/threads/counter-reconnaissance.684481/)  
 Counter-Reconnaissance (v 44) INT  
@@ -137,16 +164,44 @@ Exploration Heritage (v 46) INT
 [Gedemon's YnAEMP](https://steamcommunity.com/sharedfiles/filedetails/?id=1623957266) KR  
 실제 세계의 시작 위치와 사용자 정의 옵션이 포함된 지구 지도 모드입니다.  
 
-[Hokaths Proposals](https://forums.civfanatics.com/threads/hokaths-changes.690601/)  
-Hokaths Proposals (아직 번역 미완성)  
-Hokath님이 제작한 모드들의 집합체로 일부 국가, 기업, 트리, 요새, 건물, 유닛 등 많은 구성요소의 밸런스를 조정합니다.  
+[Global Warming (v 7)](https://forums.civfanatics.com/resources/global-warming-v-7.21157/)  
+산업 시대를 시작으로 지구 온난화가 게임에 영향을 미치도록 하는 모드입니다.  
+
+[Horem's Aloe Vera bonus resource (v 4)](https://forums.civfanatics.com/threads/aloe-vera-bonus-resource.687565/)  
+Horem's Aloe Vera bonus resource (v 4) INT  
+[Horems New Resources](https://forums.civfanatics.com/threads/wip-hnr-lite-for-cbp-beta-testers-wanted.541960/)모드에 있던 보너스 자원인 알로에 베라를 추가해주는 모드입니다.  
+
+[Jarcast & Hokath's Additional Luxuries (v 3)](https://forums.civfanatics.com/threads/additional-luxury-resources-for-vp.692236/)  
+Jarcast & Hokath's Additional Luxuries (v 3) INT  
+사치 자원인 알파카, 낙타, 석영을 추가해주는 모드입니다.  
+
+[Jarcast's Pikeman Tweak (v 2)](https://forums.civfanatics.com/resources/jarcasts-pikeman-tweak-vp.31459/)  
+Jarcast's Pikeman Tweak (v 2) INT  
+장창병의 성능을 수정하고 상위 유닛인 풀콘을 추가해주는 모드입니다.  
 
 [JFD's Sovereignty for VP (v 15a)](https://forums.civfanatics.com/threads/jfds-sovereignty-for-vp.677932/post-16680212) KR  
 정부 형태를 고르고 정부가 선호하는 법안과 정부와 관련된 불가사의가 추가되는 모드입니다. [모드 소개와 함께 번역을 해주신 분](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=275728) 이 계신데, hyuckkim님께서 이 글을 참조했는지는 모릅니다만, 여튼 이 모드를 번역해놓은 모드가 있어 이를 최신 버전에 이식했습니다. 아직 일부 정당명 등이 번역이 덜 되었습니다.  
 
+[Landmines for BNW (v 3)](https://forums.civfanatics.com/resources/landmines-for-bnw-v-3.21751/)  
+현대 시대의 지상 유닛이 건설할 수 있는 새로운 시설인 지뢰를 추가합니다.  
+
 [Maritime Weather+ (v 6)](https://forums.civfanatics.com/threads/maritime-weather.695562/)  
 Maritime Weather+ (v 6) INT  
 Maritime Battles에서 분리된 모드로 폭풍이라는 움직이는 기상 현상을 추가시켜주는 모드입니다.  
+
+[Mechanized Infantry with Soldiers, Resized (v 2)](https://steamcommunity.com/sharedfiles/filedetails/?id=81405688)  
+장갑차만 보이던 기계화 보병 유닛에 보병을 추가해주는 모드입니다.  
+
+[Misc Tweaks for VP (v 4.10)](https://forums.civfanatics.com/threads/misc-tweaks-for-vp.677688/)  
+Misc Tweaks for VP (v 4.10) INT  
+azum4roll님이 제작한 밸런스 조정 모드로 주로 게임 후반 전쟁에 초점을 맞추고 있습니다.  
+
+[Mojave Wasteland - Fallout New Vegas (v 101)](https://www.nexusmods.com/civilisationv/mods/22)  
+[폴아웃: 뉴 베가스](https://namu.wiki/w/%ED%8F%B4%EC%95%84%EC%9B%83:%20%EB%89%B4%20%EB%B2%A0%EA%B0%80%EC%8A%A4)의 배경인 [모하비 황무지](https://namu.wiki/w/%EB%AA%A8%ED%95%98%EB%B9%84%20%ED%99%A9%EB%AC%B4%EC%A7%80)를 문명 5용 지도로 만들었습니다.  
+
+[Pontoon Bridges for VP (v 2)](https://forums.civfanatics.com/threads/pontoon-bridges-for-vp.643784/)  
+Pontoon Bridges for VP (v 2) INT  
+대륙에 있는 작고 얕은 물 위를 지상 유닛이 걸어서 지나갈 수 있게 해주는 부교를 만들 수 있게 해줍니다.  
 
 [Really Advanced Setup (v 15)](https://forums.civfanatics.com/threads/really-advanced-setup.486324/) KR  
 게임을 시작하기 전의 고급 설정 화면을 훨씬 더 세세하게 바꿔주는 모드입니다.  
@@ -195,6 +250,12 @@ Recon Pay (Xtra5) Horse Thieves (v 1) INT
 
 [Reforestation (v 9)](https://steamcommunity.com/sharedfiles/filedetails/?id=198158029)  
 재식림 모드입니다. 노동자가 숲을 만들 수 있게 해줍니다.
+
+[Religion - Permanent Pantheons (v 1)](https://forums.civfanatics.com/threads/religion-permanent-pantheons.670446/)  
+문명이 개종한 후에도 항상 종교관의 혜택(각 종교관의 효과는 한 번만 적용)을 받게 해줍니다.  
+
+[Sukritact's Civ VI Style City Names (v 1)](https://forums.civfanatics.com/threads/sukritacts-civ-vi-style-city-names.607375/)  
+수도를 제외한 도시들의 이름을 무작위로 나오게 해줍니다.  
 
 [TreeSuccession (v 44)](https://forums.civfanatics.com/threads/treesuccession.626302/)  
 숲과 정글의 성장과 산불 등으로 나무를 보다 현실적으로 만들어주는 모드입니다.  
@@ -245,30 +306,18 @@ Recon Pay (Xtra2) Free ZoC (v 3) INT
 [(8) Events and Decisions (CBO) (v 14)](https://forums.civfanatics.com/threads/cbp-events-and-decisions-compatibility.562935/post-16644437)  
 도덕적 가치관에 따른 결정과 정착 이벤트를 추가해주는 모드입니다.  
 
-[(game) Capture+++ (v 5)](https://forums.civfanatics.com/threads/capture.636764/)  
-
 [(n) Subterfuge](https://forums.civfanatics.com/threads/hokaths-changes.690601/#post-16629797)  
 
 [(ui) City-States Leaders for VP](https://forums.civfanatics.com/threads/city-states-leaders-for-vp.636763/)  
 도시 국가에 지도자 초상화를 추가해주는 모드입니다.  
-※ 비영어판 문명 5 한정으로 오류가 발생하는 문제가 있습니다.  
-
-[_Named Ethnic Units_ (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
-
-[Continental Drift (v 3)](https://forums.civfanatics.com/resources/continental-drift-map-script.32429/)  
-Continental Drift (v 3) INT  
+※ 비영어판 문명 5 한정으로 오류가 발생하는 문제가 다음 업데이트에서 수정될 예정에 있습니다.  
 
 [Historical Religions Complete (BNW or GK) (v 45)](https://forums.civfanatics.com/resources/historical-religions-complete-bnw-or-gk.23172/)  
 종교를 추가해주는 모드입니다.  
 
-[Horem's Aloe Vera bonus resource (v 4)](https://forums.civfanatics.com/threads/aloe-vera-bonus-resource.687565/)  
-Horem's Aloe Vera bonus resource (v 4) INT  
-
-[Jarcast & Hokath's Additional Luxuries (v 3)](https://forums.civfanatics.com/threads/additional-luxury-resources-for-vp.692236/)  
-Jarcast & Hokath's Additional Luxuries (v 3) INT  
-
-[Jarcast's Pikeman Tweak (v 2)](https://forums.civfanatics.com/resources/jarcasts-pikeman-tweak-vp.31459/)  
-Jarcast's Pikeman Tweak (v 2) INT  
+[Hokaths Proposals](https://forums.civfanatics.com/threads/hokaths-changes.690601/)  
+Hokaths Proposals INT (아직 번역 미완성)  
+Hokath님이 제작한 모드들의 집합체로 일부 국가, 기업, 트리, 요새, 건물, 유닛 등 많은 구성요소의 밸런스를 조정합니다.  
 
 [Jarcast's Bigger Huge Map for Communitu_79a (v 5)](https://forums.civfanatics.com/threads/bigger-huge-maps-for-communitu_79a.685239/)  
 커뮤니투 지도의 거대한 버전을 만들어주는 모드입니다.  
@@ -282,13 +331,6 @@ Misc Tweaks for VP (v 4.10) INT
 더 많은 해상 유닛을 추가해주는 모드입니다.  
 
 [New Beliefs Mods](https://forums.civfanatics.com/threads/pineappledan-hungryforfood-recursives-new-beliefs.656517/)  
-
-[Pontoon Bridges for VP (v 2)](https://forums.civfanatics.com/threads/pontoon-bridges-for-vp.643784/)  
-Pontoon Bridges for VP (v 2) INT  
-
-[Quick Animations (v 1)](https://forums.civfanatics.com/threads/qol-quick-animations.698538/)  
-
-[Religion - Permanent Pantheons (v 1)](https://forums.civfanatics.com/threads/religion-permanent-pantheons.670446/)  
 
 [TorpedoBoat (v19)](https://forums.civfanatics.com/threads/torpedo-boat-for-vp.697405/)  
 TorpedoBoat (v19) INT  
