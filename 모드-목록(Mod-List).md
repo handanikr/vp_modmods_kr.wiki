@@ -74,13 +74,73 @@ Longer Eras - Historic (v 8) INT
 Route Planner for VP (v 1) INT  
 도로 건설 설정을 세세하게 할 수 있게 해주는 모드입니다. [자세한 설명은 이 글](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=416402)을 참조하세요.  
 
+[UI - Antiquity Site Tooltips (v 5)](https://www.picknmixmods.com/mods/CivV/UI/Antiquity%20Site%20Tooltips.html)  
+사적지를 발굴했을 때 나올 수 있는 것에 대한 힌트를 줍니다.  
+
+[UI - Auto Map Pins (v 4)](https://www.picknmixmods.com/mods/CivV/UI/Auto%20Map%20Pins.html)  
+UI - Map Pins 모드가 필요하며, 자동으로 지도 핀을 추가해줍니다.  
+
+[UI - City Happiness (v 17)](https://www.picknmixmods.com/mods/CivV/UI/City%20Happiness.html)  
+어느 도시에서 어떤 행복 건물을 구매할지 결정하는 데 도움이 되는 메뉴를 추가합니다.  
+
+[UI - City Production (v 15)](https://www.picknmixmods.com/mods/CivV/UI/City%20Production.html)  
+문명의 모든 도시에 대한 생산 및 초점을 보여주는 메뉴를 추가합니다.  
+
+[UI - City Religions (v 4)](https://www.picknmixmods.com/mods/CivV/UI/City%20Religions.html)  
+문명의 모든 도시에 대한 종교와 신도를 보여주는 메뉴를 추가합니다.  
+
+[UI - Diplomacy Log (v 3)(https://www.picknmixmods.com/mods/CivV/UI/Diplomacy%20Log.html)  
+외교 메뉴에 외교 관련 메시지를 모두 검토할 수 있는 항목을 추가하고, 상대 지도자의 동일한 질문에 자동으로 선택한 답변을 하도록 만듭니다.  
+
 [UI - Enhanced Rankings (v 13)](https://www.picknmixmods.com/mods/CivV/UI/Enhanced%20Rankings.html)  
 UI - Enhanced Rankings INT  
 모드 충돌이 나는 InfoAddict 모드를 대체하기 위해 추가한 모드로 문명 순위를 언제든지 볼 수 있게 하는 버튼을 게임 우측 상단에 추가해줍니다. [ㅇㅇ(周年)님이 번역을 먼저](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=269652) 하셨으나 제가 새로 번역했습니다.  
 
+[UI - Gold Alerts (v 10)](https://www.picknmixmods.com/mods/CivV/UI/Gold%20Alerts.html)  
+일정 금액의 골드에 도달하면 알림 메시지를 띄우도록 설정할 수 있게 해줍니다.  
+
 [UI - Improved City View (Vox Populi EUI) (v 20)](https://forums.civfanatics.com/threads/ui-improved-city-view-vox-populi-with-eui.627067/post-16473637)
 UI - Improved City View (Vox Populi EUI) INT  
 34UC 다음으로 VP 채용설이 나오고 있는 도시 화면을 개선해주는 모드로 걸작, 위인 미터, 건물 관리, 특히 전문가 때문에 많은 분들이 필수라고 여기는 모드입니다.  
+
+[UI - Map Pins (v 17)](https://www.picknmixmods.com/mods/CivV/UI/Map%20Pins.html)  
+맵의 위치를 기억할 수 있는 핀을 추가할 수 있습니다.  
+
+[UI - No Auto-Embark Workers](https://www.picknmixmods.com/mods/CivV/UI/No%20Auto-Embark%20Workers.html)  
+노동자가 이동 중에 자동으로 승선하지 않도록 막아줍니다.  
+
+[UI - Notify Exit Resistance (v 1)](https://www.picknmixmods.com/mods/CivV/UI/Notify%20Exit%20Resistance.html)  
+저항에서 벗어났을 때 알림을 해줍니다.  
+
+[UI - Overlay Barbarians (v 8)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Barbarians.html)  
+전략 시점에서 강조 활성화로 야만인을 볼 수 있게 해줍니다.  
+
+[UI - Overlay City Limits (v 8)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20City%20Limits.html)  
+전략 시점에서 강조 활성화로 도시 건설 제한 범위를 볼 수 있게 해줍니다.  
+
+[UI - Overlay Continents (v 8)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Continents.html)  
+전략 시점에서 강조 활성화로 지형 타일의 종류를 볼 수 있게 해줍니다.  
+
+[UI - Overlay Harbours And Airports (v 1)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Harbours%20And%20Airports.html)  
+전략 시점에서 강조 활성화로 항구와 공항을 볼 수 있게 해줍니다.  
+
+[UI - Overlay Luxuries (v 3)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Luxuries.html)  
+전략 시점에서 강조 활성화로 선택한 각 사치 자원을 볼 수 있게 해줍니다.  
+
+[UI - Overlay Resources (v 11)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Resources.html)  
+전략 시점에서 강조 활성화로 선택한 각 자원을 볼 수 있게 해줍니다.  
+
+[UI - Overlay Road And Rail (v 9)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Road%20And%20Rail.html)  
+전략 시점에서 강조 활성화로 도로와 철도를 볼 수 있게 해줍니다.  
+
+[UI - Overlay Unimproved Tiles (v 1)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Unimproved%20Tiles.html)  
+전략 시점에서 강조 활성화로 시설이 건설되지 않은 타일을 볼 수 있게 해줍니다.  
+
+[UI - Overlay Wonders (v 7)](https://www.picknmixmods.com/mods/CivV/UI/Overlay%20Wonders.html)  
+전략 시점에서 강조 활성화로 불가사의를 볼 수 있게 해줍니다.  
+
+[UI - Summary Clock (v 11)](https://www.picknmixmods.com/mods/CivV/UI/Summary%20Clock.html)  
+화면 상단에 시계를 표시해줍니다.  
 
 [UI_CustomModScreen](https://forums.civfanatics.com/resources/enhanced-modding-screen-enable-all-version.26441/)  
 모드 선택 화면을 개선해주는 모드입니다. 모든 모드를 선택하고 해제할 수 있고 필터를 만들 수도 있습니다.
@@ -268,9 +328,16 @@ Vox Populi's Bare Necessities (v 12) INT
 Whale Battles (v 1) INT  
 Maritime Battles에 추가 예정인 모드로 고래를 사냥하는 포경을 할 수 있게 해주는 모드입니다.  
 
+[Worker Mountaineering (v 3)](https://forums.civfanatics.com/threads/worker-mountaineering.630237/#post-16832854)  
+Worker Mountaineering (v 3) INT  
+노동자가 산을 탈 수 있게 해줍니다.  
+
 [World Congress Reformation (v 12)](https://forums.civfanatics.com/threads/world-congress-reformation.557864/)  
 World Congress Reformation (v 12) INT  
 세계 의회 안건을 좀 더 늘려 개선해주는 모드로 [ㅇㅇ(周年)님의 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=266788) 을 기반으로 최신 버전에 맞게 수정했습니다.  
+
+[World of Lore - DragonFable (v 1)](https://www.nexusmods.com/civilisationv/mods/25)  
+DragonFable(또는 AdventureQuest와 같은 다른 Artix Entertainment의 게임들)의 World of Lore를 배경으로 만든 지도입니다.  
 
 ***
 
