@@ -89,7 +89,7 @@ UI - Map Pins 모드가 필요하며, 자동으로 지도 핀을 추가해줍니
 [UI - City Religions (v 4)](https://www.picknmixmods.com/mods/CivV/UI/City%20Religions.html)  
 문명의 모든 도시에 대한 종교와 신도를 보여주는 메뉴를 추가합니다.  
 
-[UI - Diplomacy Log (v 3)(https://www.picknmixmods.com/mods/CivV/UI/Diplomacy%20Log.html)  
+[UI - Diplomacy Log (v 3)](https://www.picknmixmods.com/mods/CivV/UI/Diplomacy%20Log.html)  
 외교 메뉴에 외교 관련 메시지를 모두 검토할 수 있는 항목을 추가하고, 상대 지도자의 동일한 질문에 자동으로 선택한 답변을 하도록 만듭니다.  
 
 [UI - Enhanced Rankings (v 13)](https://www.picknmixmods.com/mods/CivV/UI/Enhanced%20Rankings.html)  
@@ -416,18 +416,26 @@ Recon Pay (Xtra2) Free ZoC (v 3) INT
 ### 아직 포함되지 않은 미번역 모드  
 [!Jarcast's Cities of Marble for VP (v 3)](https://forums.civfanatics.com/threads/jarcasts-cities-of-marble-for-vp.688025/)  
 !Jarcast's Cities of Marble for VP (v 3) INT  
+13개의 국가 불가사의가 추가되고, 새로 건설된 도시에 특정 건물을 부여합니다.  
 
 [(8) Events and Decisions (CBO) (v 14)](https://forums.civfanatics.com/threads/cbp-events-and-decisions-compatibility.562935/post-16644437)  
 도덕적 가치관에 따른 결정과 정착 이벤트를 추가해주는 모드입니다.  
 
 [(n) Subterfuge](https://forums.civfanatics.com/threads/hokaths-changes.690601/#post-16629797)  
+스파이 점수 체계를 완전히 다르게 바꿔줍니다.  
 
 [(ui) City-States Leaders for VP](https://forums.civfanatics.com/threads/city-states-leaders-for-vp.636763/)  
 도시 국가에 지도자 초상화를 추가해주는 모드입니다.  
 ※ 비영어판 문명 5 한정으로 오류가 발생하는 문제가 다음 업데이트에서 수정될 예정에 있습니다.  
 
+[Animations and Effects](https://forums.civfanatics.com/threads/danrells-civ5-units-thread.465145/)  
+유닛의 애니메이션과 그래픽 효과를 개선하는 모드입니다.  
+
+[Hex Conquer VP (v 7)](https://forums.civfanatics.com/threads/hex-conquer-borders-only.657531/page-4#post-16722875)
+육각 타일 경계에 대한 여러 규칙들을 바꿔주는 모드입니다.
+
 [Historical Religions Complete (BNW or GK) (v 45)](https://forums.civfanatics.com/resources/historical-religions-complete-bnw-or-gk.23172/)  
-종교를 추가해주는 모드입니다.  
+무수히 많은 현실의 종교를 추가해주는 모드입니다.  
 
 [Hokaths Proposals](https://forums.civfanatics.com/threads/hokaths-changes.690601/)  
 Hokaths Proposals INT (아직 번역 미완성)  
@@ -437,17 +445,32 @@ Hokath님이 제작한 모드들의 집합체로 일부 국가, 기업, 트리, 
 커뮤니투 지도의 거대한 버전을 만들어주는 모드입니다.  
 
 [Large Minimap for VP wth EUI only (v 1)](https://forums.civfanatics.com/threads/large-minimap.698379/)  
+미니맵의 크기를 더 크게 늘려줍니다.  
+
+[Monopoly Buildings for Vox Populi (v 3.5)](https://forums.civfanatics.com/threads/monopoly-buildings.659844/)  
+자원에 대한 독점권을 얻으면 잠금 해제되는 여러 개의 새로운 건물을 추가합니다.  
+
+[National Wonder Collection (v 3)](https://steamcommunity.com/sharedfiles/filedetails/?id=302997393)  
+게임 후반에 국가 불가사의 6개를 추가합니다.  
 
 [NavalMod(v5)](https://forums.civfanatics.com/threads/naval-capital-units-for-vp.698803/)  
-더 많은 해상 유닛을 추가해주는 모드입니다.  
+더 많은 해상 유닛을 추가해줍니다.  
 
 [New Beliefs Mods](https://forums.civfanatics.com/threads/pineappledan-hungryforfood-recursives-new-beliefs.656517/)  
+더 많은 종교를 추가해줍니다.  
+
+[Nuclear Plants Can Meltdown (v 1)](https://steamcommunity.com/sharedfiles/filedetails/?id=334658791)  
+원자력 발전소에서 노심용융이 발생할 수 있게 합니다.  
+
+[pdansTweaks](https://forums.civfanatics.com/threads/pineappledan-tweaks-for-vp.668932/)  
+Pineappledan님의 아이디어와 밸런스로 게임을 수정한 모드입니다.  
+
+[Renewable Energy (v 1)](https://steamcommunity.com/sharedfiles/filedetails/?id=338218392)  
+재생 에너지 생산 건물을 추가합니다.  
 
 [TorpedoBoat (v19)](https://forums.civfanatics.com/threads/torpedo-boat-for-vp.697405/)  
 TorpedoBoat (v19) INT  
-
-[Worker Mountaineering (v 3)](https://forums.civfanatics.com/threads/worker-mountaineering.630237/#post-16832854)  
-Worker Mountaineering (v 3) INT  
+해상 유닛과 관련 승급을 추가 및 수정 합니다.  
 
 ***
 
