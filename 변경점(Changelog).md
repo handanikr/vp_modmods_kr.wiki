@@ -10,7 +10,7 @@
   - (ui) Wonder Planner For VP KR
   - Named Ethnic Units (v 600)
   - Auto-Sell Buildings (v 1)
-  - Continental Drift (v 3)
+  - Continental Drift (v 3) (추가 지도)
   - Global Warming (v 7)
   - Horem's Aloe Vera bonus resource (v 4)
   - Jarcast & Hokath's Additional Luxuries (v 3)
