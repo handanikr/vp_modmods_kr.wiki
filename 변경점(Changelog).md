@@ -8,7 +8,7 @@
   - !Jarcast's Volcanoes for VP (v 7)
   - (game) Capture+++ (v 5)
   - (ui) Wonder Planner For VP KR
-  - _Named Ethnic Units_ (v 600)
+  - Named Ethnic Units (v 600)
   - Auto-Sell Buildings (v 1)
   - Continental Drift (v 3)
   - Global Warming (v 7)
