@@ -97,9 +97,9 @@ UI - Improved City View (Vox Populi EUI) INT
 [Wonder Race (v 7)](https://steamcommunity.com/sharedfiles/filedetails/?id=656292791) KR  
 불가사의 건설이 누가 앞서고 있는지 알려주는 모드입니다.  
 
-[Wake All and Upgrade All Units In Military Overview (v 1)](https://forums.civfanatics.com/threads/wake-all-and-upgrade-all-units-in-military-overview-v-1.689500/)
-Wake All and Upgrade All Units In Military Overview (v 1) (INT)
-모든 유닛을 업그레이드하는 버튼을 추가하는 Upgrade All Units Button In Military Overview의 상위 호환으로 옆에 모두 꺠우는 버튼도 추가해줍니다.  
+[Wake All and Upgrade All Units In Military Overview (v 1)](https://forums.civfanatics.com/threads/wake-all-and-upgrade-all-units-in-military-overview-v-1.689500/)  
+Wake All and Upgrade All Units In Military Overview (v 1) (INT)  
+모든 유닛을 업그레이드하는 버튼을 추가하는 Upgrade All Units Button In Military Overview의 상위 호환으로 옆에 모두 깨우는 버튼도 추가해줍니다.  
 
 ***
 
