@@ -27,7 +27,7 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 게임에서 우측 상단 메뉴에 승급 트리를 보여주는 버튼을 추가해주는 모드입니다. 원본 모드에 한국어를 추가하는 수정을 했습니다. 더 이상 관리하는 사람이 없어 VP에서 분리된 모드로 실제 트리와 맞지 않더라도 고쳐질 계획은 없기에 참고만 하세요.  
 
 [Faster Turn Processing](https://steamcommunity.com/sharedfiles/filedetails/?id=2625109123)  
-한 때 VP에 포함되었다가 제외되었던 LuaJIT의 포크된 버전인 MoonJIT를 문명 5에 적용하는 .dll 파일입니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1) 이를 통해 문명 5 내에서 Lua 언어와 관련된 부분의 성능을 향상시켜 줍니다. 대표적으로 턴렉을 줄여줍니다. 다만, 이것이 강제로 MoonJIT을 적용해 오류의 원인이 되기도 해서 선택에 따라 설치할 수 있게 하였습니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1)  
+한 때 VP에 포함되었다가 제외되었던 LuaJIT의 포크된 버전인 MoonJIT를 문명 5에 적용하는 .dll 파일입니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1) 이를 통해 문명 5 내에서 Lua 언어와 관련된 부분의 성능을 향상시켜 줍니다. 대표적으로 턴렉을 줄여줍니다. 다만, 이것이 강제로 MoonJIT을 적용해 오류의 원인이 되기도 해서 선택에 따라 설치할 수 있게 하였습니다.  
 
 ***
 
@@ -343,7 +343,7 @@ World Congress Reformation (v 12) INT
 세계 의회 안건을 좀 더 늘려 개선해주는 모드로 [ㅇㅇ(周年)님의 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=266788) 을 기반으로 최신 버전에 맞게 수정했습니다.  
 
 [World of Lore - DragonFable (v 1)](https://www.nexusmods.com/civilisationv/mods/25)  
-DragonFable(또는 AdventureQuest와 같은 다른 Artix Entertainment의 게임들)의 World of Lore를 배경으로 만든 지도입니다.  
+[DragonFable](https://www.dragonfable.com/)(또는 [AdventureQuest](https://www.battleon.com/)와 같은 다른 [Artix Entertainment](https://www.artix.com/)의 게임들)의 World of Lore를 배경으로 만든 지도입니다.  
 
 ***
 
