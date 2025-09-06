@@ -345,6 +345,9 @@ World Congress Reformation (v 12) INT
 [World of Lore - DragonFable (v 1)](https://www.nexusmods.com/civilisationv/mods/25)  
 [DragonFable](https://www.dragonfable.com/)(또는 [AdventureQuest](https://www.battleon.com/)와 같은 다른 [Artix Entertainment](https://www.artix.com/)의 게임들)의 World of Lore를 배경으로 만든 지도입니다.  
 
+[zai4z's Landmark Cultural Variation (v 1)](https://forums.civfanatics.com/threads/zai4zs-landmark-cultural-variation.699724/)
+랜드마크의 디자인을 문화별로 4종으로 늘려줍니다.
+
 ***
 
 ### 모드팩에 포함되지 않은 모드  
