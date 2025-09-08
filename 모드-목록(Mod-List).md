@@ -99,7 +99,7 @@ UI - Enhanced Rankings INT
 [UI - Gold Alerts (v 10)](https://www.picknmixmods.com/mods/CivV/UI/Gold%20Alerts.html)  
 일정 금액의 골드에 도달하면 알림 메시지를 띄우도록 설정할 수 있게 해줍니다.  
 
-[UI - Improved City View (Vox Populi EUI) (v 20)](https://forums.civfanatics.com/threads/ui-improved-city-view-vox-populi-with-eui.627067/post-16473637)
+[UI - Improved City View (Vox Populi EUI) (v 20)](https://forums.civfanatics.com/threads/ui-improved-city-view-vox-populi-with-eui.627067/post-16473637)  
 UI - Improved City View (Vox Populi EUI) INT  
 34UC 다음으로 VP 채용설이 나오고 있는 도시 화면을 개선해주는 모드로 걸작, 위인 미터, 건물 관리, 특히 전문가 때문에 많은 분들이 필수라고 여기는 모드입니다.  
 
