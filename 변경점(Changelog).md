@@ -1,3 +1,27 @@
+### [2025년 9월 9일]() **(+추가 모드)**
+- (6) Future Age for VP 모드를 베타 4 버전으로 롤백했습니다.
+- (j) Bare Necessities for VP 모드의 미번역된 업데이트 부분을 번역했습니다.
+
+***
+
+### [2025년 9월 8일]() **(+추가 모드)**
+- (j) Bare Necessities for VP 모드를 14.2 버전으로 업데이트 했습니다.
+- (6) Future Age for VP 모드를 베타 4.5 버전으로 업데이트 했습니다.
+- 전략 자원 창에 말만 나오거나, JFD 주권 모드가 고장나는 등의 문제를 일으키던 MoonJIT가 적용된 lua51_Win32.dll 파일을 제외하고, 원본 문명 5의 lua51_Win32.dll 파일로 교체하게 해놨습니다.
+
+***
+
+### [2025년 9월 7일]() **(+추가 모드)**
+- Future Age for VP 미래 시대 모드를 베타 4 버전으로 업데이트 했습니다.
+- Horizontal Leaders' Portraits for VP 모드가 도시 국가 정보를 없애버리는 문제가 있어 제외 되었습니다.
+- 폰트 오류가 보고된 _Named Ethnic Units_ (v 600) 모드가 제외 되었습니다.
+- Vox Populi's Bare Necessities 모드가 Bare Necessities for VP 모드로 리마스터 되면서 업데이트 되었습니다.
+- Enlightenment Era for VP 계몽 시대 모드의 업데이트가 있었으며, 이 업데이트로 34UC 모드에도 파일에 수정이 있었습니다.
+- More Wonders for VP 모드가 v23.7 버전에서 v24 베타 4 버전으로 업데이트 되었습니다.
+- Landmark Cultural Variation 모드가 추가되었습니다. 한 가지 디자인 뿐이던 랜드마크의 디자인을 4가지로 늘렸습니다.
+
+***
+
 ### [2025년 9월 4일]() **(+추가 모드)**
 - (6) Future Age for VP 모드의 최신 베타 3 버전을 적용하였습니다.
 - 구버전 (6) Future Age for VP 모드를 최신 버전으로 교체해 지뢰해역으로 정상적으로 표기됩니다.
