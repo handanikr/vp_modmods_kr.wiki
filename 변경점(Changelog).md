@@ -4,14 +4,14 @@
 
 ***
 
-### [2025년 9월 8일]() **(+추가 모드)**
+### [2025년 9월 8일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426378) **(+추가 모드)**
 - (j) Bare Necessities for VP 모드를 14.2 버전으로 업데이트 했습니다.
 - (6) Future Age for VP 모드를 베타 4.5 버전으로 업데이트 했습니다.
 - 전략 자원 창에 말만 나오거나, JFD 주권 모드가 고장나는 등의 문제를 일으키던 MoonJIT가 적용된 lua51_Win32.dll 파일을 제외하고, 원본 문명 5의 lua51_Win32.dll 파일로 교체하게 해놨습니다.
 
 ***
 
-### [2025년 9월 7일]() **(+추가 모드)**
+### [2025년 9월 7일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426236) **(+추가 모드)**
 - Future Age for VP 미래 시대 모드를 베타 4 버전으로 업데이트 했습니다.
 - Horizontal Leaders' Portraits for VP 모드가 도시 국가 정보를 없애버리는 문제가 있어 제외 되었습니다.
 - 폰트 오류가 보고된 _Named Ethnic Units_ (v 600) 모드가 제외 되었습니다.
@@ -22,7 +22,7 @@
 
 ***
 
-### [2025년 9월 4일]() **(+추가 모드)**
+### [2025년 9월 4일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426032) **(+추가 모드)**
 - (6) Future Age for VP 모드의 최신 베타 3 버전을 적용하였습니다.
 - 구버전 (6) Future Age for VP 모드를 최신 버전으로 교체해 지뢰해역으로 정상적으로 표기됩니다.
 - 오스트리아 고유 건물 이름을 커피하우스로 수정하고 중복되던 계몽 시대의 건물을 카페로 수정하였습니다.
