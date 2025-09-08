@@ -338,8 +338,8 @@ World Congress Reformation (v 12) INT
 [World of Lore - DragonFable (v 1)](https://www.nexusmods.com/civilisationv/mods/25)  
 [DragonFable](https://www.dragonfable.com/)(또는 [AdventureQuest](https://www.battleon.com/)와 같은 다른 [Artix Entertainment](https://www.artix.com/)의 게임들)의 World of Lore를 배경으로 만든 지도입니다.  
 
-[zai4z's Landmark Cultural Variation (v 1)](https://forums.civfanatics.com/threads/zai4zs-landmark-cultural-variation.699724/)
-랜드마크의 디자인을 문화별로 4종으로 늘려줍니다.
+[zai4z's Landmark Cultural Variation (v 1)](https://forums.civfanatics.com/threads/zai4zs-landmark-cultural-variation.699724/)  
+랜드마크의 디자인을 문화별로 4종으로 늘려줍니다.  
 
 ***
 
@@ -420,6 +420,9 @@ Recon Pay (Xtra2) Free ZoC (v 3) INT
 [(8) Events and Decisions (CBO) (v 14)](https://forums.civfanatics.com/threads/cbp-events-and-decisions-compatibility.562935/post-16644437)  
 도덕적 가치관에 따른 결정과 정착 이벤트를 추가해주는 모드입니다.  
 
+[(n) Semper Fidelis](https://forums.civfanatics.com/threads/semper-fidelis-ideologies-expansion-pack.693449/)  
+종교 승리 모드와 세트로 새로운 3개의 이념을 추가해주는 모드입니다. Bare Necessities 모드와 충돌로 제외되었으나 리마스터가 이루어지면서 호환되도록 바뀌어 계획에 다시 넣게 되었습니다.  
+
 [(n) Subterfuge](https://forums.civfanatics.com/threads/hokaths-changes.690601/#post-16629797)  
 스파이 점수 체계를 완전히 다르게 바꿔줍니다.  
 
@@ -486,9 +489,6 @@ VP 커뮤니티 이벤트 모드를 오버홀하는 모드입니다. 최신 VP�
 
 [(n) Religious Victory](https://forums.civfanatics.com/threads/religious-victory.689729/)  
 종교 승리를 추가해주는 모드입니다. 번역까지 끝마쳤지만, 게임이 아예 진행 불가능한 문제가 있어 제외되었습니다.  
-
-[(n) Semper Fidelis](https://forums.civfanatics.com/threads/semper-fidelis-ideologies-expansion-pack.693449/)  
-종교 승리 모드와 세트로 새로운 3개의 이념을 추가해주는 모드입니다. Vox Populi's Bare Necessities 모드와 충돌로 제외되었습니다.  
 
 [(text) Promotion Overhaul for VP](https://forums.civfanatics.com/threads/promotion-overhaul-for-vp.626728/)  
 (text) Promotion Overhaul for VP INT (AI)  
