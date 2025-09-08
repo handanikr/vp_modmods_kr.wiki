@@ -99,9 +99,6 @@ UI - Enhanced Rankings INT
 [UI - Gold Alerts (v 10)](https://www.picknmixmods.com/mods/CivV/UI/Gold%20Alerts.html)  
 일정 금액의 골드에 도달하면 알림 메시지를 띄우도록 설정할 수 있게 해줍니다.  
 
-[UI - Horizontal Leaders' Portraits for VP (v2.1)](https://forums.civfanatics.com/resources/ui-horizontal-leaders-portraits-for-vp.32497/)  
-화면 오른쪽의 지도자 초상화를 가로로 배치해줍니다.  
-
 [UI - Improved City View (Vox Populi EUI) (v 20)](https://forums.civfanatics.com/threads/ui-improved-city-view-vox-populi-with-eui.627067/post-16473637)
 UI - Improved City View (Vox Populi EUI) INT  
 34UC 다음으로 VP 채용설이 나오고 있는 도시 화면을 개선해주는 모드로 걸작, 위인 미터, 건물 관리, 특히 전문가 때문에 많은 분들이 필수라고 여기는 모드입니다.  
@@ -507,6 +504,9 @@ City States Leaders II INT
 [Reworked Top Panel (v 5)](https://forums.civfanatics.com/threads/bals-qol-ui-mods-and-stuff-linked-units-assign-all-to-project-commander-borders-military-log-etc.674267/post-16460166)  
 Reworked Top Panel (v 5) INT  
 게임 내에서 상단 패널 UI를 개선해주는 모드입니다. 현재 VP와 호환되지 않아 흔적만 남겨두고 계획은 취소되었습니다.  
+
+[UI - Horizontal Leaders' Portraits for VP (v2.1)](https://forums.civfanatics.com/resources/ui-horizontal-leaders-portraits-for-vp.32497/)  
+화면 오른쪽의 지도자 초상화를 가로로 배치해줍니다. 도시국가 목록이 표시가 안 되는 문제가 있어 제외되었습니다.  
 
 [Upgrade All Units Button In Military Overview (v 2)](https://forums.civfanatics.com/threads/qol-upgrade-all-units-button-in-military-overview.682903/)  
 Upgrade All Units Button In Military Overview INT  
