@@ -26,9 +26,6 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 [UI - Promotion Tree for VP](https://forums.civfanatics.com/threads/ui-promotion-tree-for-vp.690546/)  
 게임에서 우측 상단 메뉴에 승급 트리를 보여주는 버튼을 추가해주는 모드입니다. 원본 모드에 한국어를 추가하는 수정을 했습니다. 더 이상 관리하는 사람이 없어 VP에서 분리된 모드로 실제 트리와 맞지 않더라도 고쳐질 계획은 없기에 참고만 하세요.  
 
-[Faster Turn Processing](https://steamcommunity.com/sharedfiles/filedetails/?id=2625109123)  
-한 때 VP에 포함되었다가 제외되었던 LuaJIT의 포크된 버전인 MoonJIT를 문명 5에 적용하는 .dll 파일입니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1) 이를 통해 문명 5 내에서 Lua 언어와 관련된 부분의 성능을 향상시켜 줍니다. 대표적으로 턴렉을 줄여줍니다. 다만, 이것이 강제로 MoonJIT을 적용해 오류의 원인이 되기도 해서 선택에 따라 설치할 수 있게 하였습니다.  
-
 ***
 
 ### VP용 편의성 모드  
@@ -202,9 +199,6 @@ More Wonder와는 별개의 모드로 함께 사용 가능한 불가사의 추�
 [(visual) Unit Scaling and Formation for VP (v 12)](https://forums.civfanatics.com/resources/unit-scaling-and-formation-for-vp.30045/)  
 유닛의 비율과 배치를 현실적으로 바꿔주는 모드입니다.  
 
-[=Named Ethnic Units= (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
-각 문명의 역사적, 문화적 정체성을 반영하도록 43개 문명의 250개 이상의 고유 유닛 디자인과 이름을 개선합니다.  
-
 [Better Lakes for Vox Populi (v 3)](https://forums.civfanatics.com/threads/better-lakes-for-vp.662230/post-16776196)  
 Better Lakes for Vox Populi INT  
 호수의 용도를 좀 더 늘려주는 모드로 호수가 민물 호수와 염호(소금 호수)로 나뉘고 이에 따라 다른 자원(물고기, 민물고기)이 나옵니다. hyuckkim님의 번역을 최신 버전에 맞게 수정했습니다. 
@@ -326,9 +320,8 @@ Recon Pay (Xtra5) Horse Thieves (v 1) INT
 [TreeSuccession (v 44)](https://forums.civfanatics.com/threads/treesuccession.626302/)  
 숲과 정글의 성장과 산불 등으로 나무를 보다 현실적으로 만들어주는 모드입니다.  
 
-[Vox Populi's Bare Necessities (v 12)](https://forums.civfanatics.com/threads/bare-necessities.645157/)  
-Vox Populi's Bare Necessities (v 12) INT  
-잡다하게 많은 것들을 추가해주는 모드로 [ㅇㅇ(周年)님의 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=266786) 을 기반으로 최신 버전에 맞게 수정했습니다.  
+[(j) Bare Necessities (v 14)](https://forums.civfanatics.com/threads/bare-necessities-remastered.699690/)  
+[Vox Populi's Bare Necessities (v 12)](https://forums.civfanatics.com/threads/bare-necessities.645157/) 모드의 리마스터 모드입니다.  
 
 [Whale Battles (v 1)](https://forums.civfanatics.com/threads/maritime-battles-for-vp.625642/post-16829248)  
 Whale Battles (v 1) INT  
@@ -481,6 +474,13 @@ TorpedoBoat (v19) INT
 ***
 
 ### 영구 제외된 모드  
+
+[Faster Turn Processing](https://steamcommunity.com/sharedfiles/filedetails/?id=2625109123)  
+한 때 VP에 포함되었다가 제외되었던 LuaJIT의 포크된 버전인 MoonJIT를 문명 5에 적용하는 .dll 파일입니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1) 턴렉 감소를 노렸으나 버그가 더 심해 결국 제외되었습니다.  
+
+[=Named Ethnic Units= (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
+각 문명의 역사적, 문화적 정체성을 반영하도록 43개 문명의 250개 이상의 고유 유닛 디자인과 이름을 개선합니다. 오류를 제보 받아 제외되었습니다.
+
 [(7a) VP Events Overhaul (Expansion Pack system) (v 2.1)](https://forums.civfanatics.com/threads/7a-vp-events-overhaul-expansion-pack-system.688052/)  
 VP 커뮤니티 이벤트 모드를 오버홀하는 모드입니다. 최신 VP와 호환되지 않는 문제로 제외 되었습니다.  
 
@@ -511,3 +511,7 @@ Reworked Top Panel (v 5) INT
 [Upgrade All Units Button In Military Overview (v 2)](https://forums.civfanatics.com/threads/qol-upgrade-all-units-button-in-military-overview.682903/)  
 Upgrade All Units Button In Military Overview INT  
 이름 그대로 군사 화면에서 모든 유닛 업그레이드 버튼을 추가해주는 모드입니다. [상위호환 대체제](https://forums.civfanatics.com/threads/wake-all-and-upgrade-all-units-in-military-overview-v-1.689500/) 로 교체되었습니다.  
+
+[Vox Populi's Bare Necessities (v 12)](https://forums.civfanatics.com/threads/bare-necessities.645157/)  
+Vox Populi's Bare Necessities (v 12) INT  
+잡다하게 많은 것들을 추가해주는 모드로 [ㅇㅇ(周年)님의 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=266786) 을 기반으로 최신 버전에 맞게 수정했습니다. [(j) Bare Necessities (v 14)](https://forums.civfanatics.com/threads/bare-necessities-remastered.699690/) 리마스터 모드가 나옴에 따라 교체되어 제외되었습니다.
