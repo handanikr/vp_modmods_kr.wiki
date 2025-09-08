@@ -45,7 +45,7 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 [Auto-Sell Buildings (v 1)](https://steamcommunity.com/sharedfiles/filedetails/?id=3420312446)  
 도시를 불태우기로 선택하면 자동으로 건물들을 팔아 주는 모드입니다.  
 
-[Elephant Sound When Circus Built (v 1)](https://forums.civfanatics.com/threads/elephant-sound-when-circus-built.690742/))  
+[Elephant Sound When Circus Built (v 1)](https://forums.civfanatics.com/threads/elephant-sound-when-circus-built.690742/)  
 서커스 건설이 완성되었을 때 코끼리 울음소리가 나도록 해주는 단순하지만 직관적인 모드입니다.  
 
 [InGame Editor+ (v 46)](https://forums.civfanatics.com/threads/ingame-editor-for-vp.679650/)  
