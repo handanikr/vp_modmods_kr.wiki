@@ -46,7 +46,7 @@ VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (
 도시를 불태우기로 선택하면 자동으로 건물들을 팔아 주는 모드입니다.  
 
 [CivSelection](https://forums.civfanatics.com/threads/true-alternative-leaders.553260/)  
-지도자 선택을 좀 더 편리하게 해주며, 특히 한 문명에 여러 지도자가 있는 경우 선택이 편해집니다.  
+정식 명칭은 True Alternative Leaders(진정한 대체 지도자)모드로 지도자 선택을 좀 더 편리하게 해주며, 특히 한 문명에 여러 지도자가 있는 경우 선택이 편해집니다.  
 
 [Elephant Sound When Circus Built (v 1)](https://forums.civfanatics.com/threads/elephant-sound-when-circus-built.690742/)  
 서커스 건설이 완성되었을 때 코끼리 울음소리가 나도록 해주는 단순하지만 직관적인 모드입니다.  
