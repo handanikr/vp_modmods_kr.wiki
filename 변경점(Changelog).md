@@ -1,3 +1,24 @@
+### [2025년 9월 10일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426602) **(+추가 모드)**
+
+- 설치 프로그램이 제멋대로 문명 5 설치 폴더에 VP 한국어 깃허브에 있는 모든 폴더들의 이름으로 된 비어있는 0kb 짜리 폴더들을 만들어내는 버그를 고쳤습니다.
+- (6) Future Age for VP 모드를 베타 4.9 버전으로 업데이트했습니다.
+- 팀타님의 추가 문명 번역들을 포함하였습니다. 덜 바뀐 language_en_us를 language_ko_kr로 변경하는 소소한 수정이 더해졌습니다.
+  * !Jarcast's Ndongo-Matam ba for VP (v 1)
+  * !Jarcast's The Navajo for VP (v 2)
+  * (Primary) - Gwennog's France - Philippe Auguste for VP (v.6)
+  * (Unity) - GH's Louisiana - Joseph Beausoleil Broussard for VP (v.12)
+  * Colonialist Legacies' Inuit for VP
+  * Jarcast & Hokath's Tibet for VP (v 5)
+  * Jarcast's Italy for VP (v 2)
+  * JFD's Papal States for VP
+  * (v 10) Leugi's Israel for VP
+
+- 3 Units per Tile (v 1) 모드가 추가되었습니다. 한 타일에 유닛 3개씩 쌓는게 가능해지는 모드로, 내부 파일의 숫자를 고쳐서 999까지도 이론적으로는 설정 가능하다고 합니다. 물론 그 전에 겜이 터질 것이고 컴은 이를 제대로 활용 못 할 가능성도 있으니 적당히 조절해 쓰시길 권장합니다.
+
+- 설치 과정에서 Artful 텍스처와 Vibrant 텍스처 중 하나를 선택할 수 있게 되었습니다. Artful은 좀 화사하게 만들어준다면, 기존 VP 한국어에 포함되있던 Vibrant는 조금 더 선명한 느낌입니다.
+
+***
+
 ### [2025년 9월 9일]() **(+추가 모드)**
 - (6) Future Age for VP 모드를 베타 4 버전으로 롤백했습니다.
 - (j) Bare Necessities for VP 모드의 미번역된 업데이트 부분을 번역했습니다.
