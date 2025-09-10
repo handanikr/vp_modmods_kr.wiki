@@ -343,7 +343,7 @@ World Congress Reformation (v 12) INT
 
 ***
 
-### 모드팩에 포함되지 않은 모드  
+### 모드팩으로 만들면 문제가 생기는 모드  
 [(ui) List Enhancements for VP](https://forums.civfanatics.com/threads/list-enhancements-for-vp.638546/)  
 도시 화면의 유닛 목록을 개선시켜주는 모드입니다.  
 ※ 모드팩 한정으로 UI가 망가져 플레이에 불편을 주기에 모드팩에서 제외됩니다.  
