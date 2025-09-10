@@ -1,3 +1,6 @@
+
+***
+
 ### [2025년 9월 11일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426611) **(+추가 모드)**
 
 - (6) Future Age for VP 베타 4.9 버전 핫픽스 업데이트를 했습니다.
@@ -469,3 +472,5 @@
 ### [2025년 2월 23일](https://gall.dcinside.com/mgallery/board/view?id=civilization&no=410607)
 - VP 모드 4.19.1 버전과 VP 모드 4.15.2 버전의 한글 패치를 합쳐 모드팩을 만들었습니다.
 - 이 실험적인 모드팩이 2025년 부터 다시 재개된 VP 한국어 모드 제작의 발단이 되었습니다.
+
+***
