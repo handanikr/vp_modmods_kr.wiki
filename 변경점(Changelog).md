@@ -1,3 +1,9 @@
+### [2025년 9월 11일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426611) **(+추가 모드)**
+
+- (6) Future Age for VP 베타 4.9 버전 핫픽스 업데이트를 했습니다.
+
+***
+
 ### [2025년 9월 10일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426602) **(+추가 모드)**
 
 - 설치 프로그램이 제멋대로 문명 5 설치 폴더에 VP 한국어 깃허브에 있는 모든 폴더들의 이름으로 된 비어있는 0kb 짜리 폴더들을 만들어내는 버그를 고쳤습니다.
