@@ -1,9 +1,9 @@
-
 ***
 
 ### [2025년 9월 11일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426611) **(+추가 모드)**
 
 - (6) Future Age for VP 베타 4.9 버전 핫픽스 업데이트를 했습니다.
+- JFD's Papal States for VP (v 10) 모드의 한국어가 표시되지 않는 문제를 고쳤습니다.
 
 ***
 
