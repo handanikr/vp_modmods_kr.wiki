@@ -1,3 +1,14 @@
+
+***
+
+### [2025년 9월 14일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426854) **(+모드 모음)**
+
+<img width="330" height="330" alt="vpkr" src="https://github.com/user-attachments/assets/46dcf78a-082e-4a14-9266-5c98d79f88a2" />
+
+- (6) Future Age for VP 모드를 5.0 버전으로 업데이트 하였습니다.
+- 설치프로그램이 자동으로 지우는 과거 버전 모드 중 누락된 부분을 추가했습니다.
+- 설치프로그램의 아이콘을 위와 같이 바꿨습니다.
+
 ***
 
 ### [2025년 9월 13일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426771) **(+모드 모음)**
