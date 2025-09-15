@@ -1,7 +1,8 @@
 ### [2025년 9월 15일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=426971) **(+모드 모음)**
 
-- (6) Future Age for VP 모드가 업데이트 되었습니다.
+- (6) Future Age for VP 모드가 두 번 업데이트 되었습니다.
 - 넣지도 않은 Jarcast's Bigger Huge Map for Communitu_79a 모드가 설치 목록에 뜨던 버그를 고쳤습니다.
+- !Jarcast's Ndongo-Matamba for VP 모드가 v 2로 업데이트 되고 팀타님에 의해 번역도 반영되었습니다.
 
 ***
 
