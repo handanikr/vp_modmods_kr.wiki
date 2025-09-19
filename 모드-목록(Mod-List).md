@@ -183,14 +183,14 @@ More Wonder와는 별개의 모드로 함께 사용 가능한 불가사의 추�
 [(8) Enhanced Air Warfare 4VP (v 2)](https://cafe.naver.com/civilization4/290678)  
 공군 유닛을 추가해주는 모드입니다. 두 가지 번역이 존재하는데 하나는 [어느 유동닉님이 그림판 그림으로 그린 파일로 제공](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=275066) 했고, 다른 하나는 [CAYM님의 번역본](https://cafe.naver.com/civilization4/289556) 이 존재합니다. 이 번역은 CAYM님 번역본을 사용합니다.  
 
-[(9a) CAYM Balance Change](https://cafe.naver.com/civilization4/290678)
-CAYM님의 Tweaks 모드 중 하나로 CAYM님의 밸런스 변경 모드입니다.
+[(9a) CAYM Balance Change](https://cafe.naver.com/civilization4/290678)  
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 밸런스 변경 모드입니다.  
 
-[(9b) CAYM Unit Change](https://cafe.naver.com/civilization4/290678)
-CAYM님의 Tweaks 모드 중 하나로 CAYM님의 유닛 변경 모드입니다.
+[(9b) CAYM Unit Change](https://cafe.naver.com/civilization4/290678)  
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 유닛 변경 모드입니다.  
 
-[(9c) CAYM Improvement Change](https://cafe.naver.com/civilization4/290678)
-CAYM님의 Tweaks 모드 중 하나로 CAYM님의 시설 변경 모드입니다.
+[(9c) CAYM Improvement Change](https://cafe.naver.com/civilization4/290678)  
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 시설 변경 모드입니다.  
 
 [(overhaul) Enlightenment Era for VP](https://forums.civfanatics.com/threads/enlightenment-era-for-vp-4-22.698499/)  
 (overhaul) Enlightenment Era for VP INT  
