@@ -1,3 +1,11 @@
+### [2025년 9월 20일]() **(+모드 모음)**
+- (6) Future Age for VP 모드가 업데이트 되었습니다.
+- (8) Enhanced Air Warfare 4VP (v 2) 모드가 업데이트 되었습니다.
+- (9a) CAYM Balance Change 모드가 추가되었습니다.
+- (9b) CAYM Unit Change 모드가 추가되었습니다.
+- (9c) CAYM Improvement Change 모드가 추가되었습니다.
+- 그 동안 번역되지 않고 실수로 추가된 Misc Tweaks for VP (v 4.10)모드의 번역을 마쳤습니다.
+
 ### [2025년 9월 15일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=427021) **(+모드 모음)**
 
 - (6) Future Age for VP 모드가 두 번 업데이트 되었습니다.
