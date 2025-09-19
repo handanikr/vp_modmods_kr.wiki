@@ -7,6 +7,7 @@
 - (j) Bare Necessities (v 14) 모드를 업데이트했습니다.
 - Faster Non-Aircraft Animations (v 1) 모드를 VP 한국어 모드에 추가했습니다. Quick Turns (v 10) 모드와의 충돌로 모드팩에는 추가하지 않습니다.
 - 번역되지 않고 실수로 추가된 Misc Tweaks for VP (v 4.10)모드의 번역을 마치고 모드팩에도 추가했습니다.
+- 싱글 플레이 빠른 이동 설정의 설명이 싱글 플레이가 아닌 멀티 플레이로 잘못 표기된 부분을 수정했습니다.
 
 ### [2025년 9월 15일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=427021) **(+모드 모음)**
 
