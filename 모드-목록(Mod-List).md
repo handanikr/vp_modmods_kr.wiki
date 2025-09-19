@@ -174,15 +174,23 @@ More Wonder와는 별개의 모드로 함께 사용 가능한 불가사의 추�
 !Jarcast's Volcanoes for VP (v 7) INT  
 화산과 함께 관련된 요소들을 추가해주는 모드입니다.  
 
-[(6) Future Age for VP](https://cafe.naver.com/civilization4/290576)  
+[(6) Future Age for VP](https://cafe.naver.com/civilization4/290652)  
 시대가 미래로 갈수록 문명 5에서도 VP에서도 다소 부실하다는 평이 많은데 이를 보완해주는 미래 시대를 추가해주는 모드입니다.
 
 [(game) Capture+++ (v 5)](https://forums.civfanatics.com/threads/capture.636764/)  
 개척자, 위인(+고유 위인), 외교, 종교 유닛, 우주선 부품도 포획할 수 있게 해주는 모드입니다.  
 
-[(overhaul) Enhanced Air Warfare 4VP (v 1.9)](https://forums.civfanatics.com/threads/enhanced-air-warfare-4vp.656114/)  
-(overhaul) Enhanced Air Warfare 4VP INT  
-공군 유닛을 추가해주는 모드입니다. 두 가지 번역이 존재하는데 하나는 [어느 유동닉님이 그림판 그림으로 그린 파일로 제공](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=275066) 했고, 다른 하나는 [CAYM님의 번역본](https://cafe.naver.com/civilization4/289556) 이 존재합니다. 하지만, 이번 번역은 CAYM님 번역본을 참조하되 사실상 대부분을 직접 새로 번역했습니다. 공군 모드 또한 CAYM님의 수정본이 아닌 원본을 사용했습니다.  
+[(8) Enhanced Air Warfare 4VP (v 2)](https://cafe.naver.com/civilization4/290678)  
+공군 유닛을 추가해주는 모드입니다. 두 가지 번역이 존재하는데 하나는 [어느 유동닉님이 그림판 그림으로 그린 파일로 제공](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=275066) 했고, 다른 하나는 [CAYM님의 번역본](https://cafe.naver.com/civilization4/289556) 이 존재합니다. 이 번역은 CAYM님 번역본을 사용합니다.  
+
+[(9a) CAYM Balance Change](https://cafe.naver.com/civilization4/290678)
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 밸런스 변경 모드입니다.
+
+[(9b) CAYM Unit Change](https://cafe.naver.com/civilization4/290678)
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 유닛 변경 모드입니다.
+
+[(9c) CAYM Improvement Change](https://cafe.naver.com/civilization4/290678)
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 시설 변경 모드입니다.
 
 [(overhaul) Enlightenment Era for VP](https://forums.civfanatics.com/threads/enlightenment-era-for-vp-4-22.698499/)  
 (overhaul) Enlightenment Era for VP INT  
