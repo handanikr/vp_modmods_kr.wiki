@@ -1,6 +1,6 @@
 ### [2025년 9월 20일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=427373) **(+모드 모음)**
 - (6) Future Age for VP 모드를 업데이트했습니다.
-- (8) Enhanced Air Warfare 4VP (v 2) 모드를 업데이트했습니다.
+- (8) Enhanced Air Warfare 4VP (v 2) 모드를 (8) Air Archive for VP 모드로 업데이트했습니다.
 - (9a) CAYM Balance Change 모드를 VP 한국어 모드, 모드팩에 추가했습니다.
 - (9b) CAYM Unit Change 모드를, VP 한국어 모드, 모드팩에 추가했습니다.
 - (9c) CAYM Improvement Change 모드를 VP 한국어 모드, 모드팩에 추가했습니다.
