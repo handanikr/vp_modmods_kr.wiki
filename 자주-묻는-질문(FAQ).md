@@ -19,11 +19,10 @@
 
 ### Q. 모드와 모드팩을 지우고 싶어요!
 
-모드 설치 경로: C:\Users\당신의계정명\문서(Documents)\My Games\Sid Meier's Civilization 5\MODS
-모드팩 설치 경로: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization V\Assets\DLC
+모드 설치 경로: C:\Users\당신의계정명\문서(Documents)\My Games\Sid Meier's Civilization 5\MODS  
+모드팩 설치 경로: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization V\Assets\DLC  
 
-모드와 모드팩은 기본적으론 저 경로에 설치됩니다. **MP_MODSPACK, UI_bc1, VPUI, UI_CustomModScreen, UI_SukMainMenu, VT** 이렇게 6개 폴더를 통째로 지우면 됩니다.
-
+모드와 모드팩은 기본적으론 저 경로에 설치됩니다. **MP_MODSPACK, UI_bc1, VPUI, UI_CustomModScreen, UI_SukMainMenu, VT** 이렇게 6개 폴더를 통째로 지우면 됩니다.  
 
 ***
 
