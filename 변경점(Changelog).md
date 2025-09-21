@@ -1,14 +1,14 @@
 
 ***
 
-### [2025년 9월 22일]() **(+모드 모음)**
-- 다음의 모드들을 업데이트했습니다:
-  - !Jarcast's Hidden Wonders (VP) (v 3)
-  - (6) Future Age for VP
-  - (8) Air Archive for VP
-  - (9a) CAYM Balance Change
-  - (9b) CAYM Unit Change
-  - (9c) CAYM Improvement Change
+### [2025년 9월 22일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=427521) **(+모드 모음)**
+다음의 모드들을 업데이트했습니다:
+- !Jarcast's Hidden Wonders (VP) (v 3)
+- (6) Future Age for VP
+- (8) Air Archive for VP
+- (9a) CAYM Balance Change
+- (9b) CAYM Unit Change
+- (9c) CAYM Improvement Change
 
 ***
 
