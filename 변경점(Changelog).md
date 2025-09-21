@@ -2,12 +2,13 @@
 ***
 
 ### [2025년 9월 22일]() **(+모드 모음)**
-- !Jarcast's Hidden Wonders (VP) (v 3) 모드를 업데이트했습니다.
-- (6) Future Age for VP 모드를 업데이트했습니다.
-- (8) Air Archive for VP 모드로 업데이트했습니다.
-- (9a) CAYM Balance Change 모드를 업데이트했습니다.
-- (9b) CAYM Unit Change 모드를 업데이트했습니다.
-- (9c) CAYM Improvement Change 모드를 업데이트했습니다.
+- 다음의 모드들을 업데이트했습니다:
+  - !Jarcast's Hidden Wonders (VP) (v 3)
+  - (6) Future Age for VP
+  - (8) Air Archive for VP
+  - (9a) CAYM Balance Change
+  - (9b) CAYM Unit Change
+  - (9c) CAYM Improvement Change
 
 ***
 
