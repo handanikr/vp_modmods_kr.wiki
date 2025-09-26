@@ -1,7 +1,33 @@
+***
+
+### [2025년 9월 26일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=427942) **(+모드 모음)**
+
+- 다음의 모드들을 CAYM님 권장안으로 변경 및 업데이트했습니다:
+  - InGame Editor+ (v 46) → (-) InGame Editor+ (v 46)
+  - Music Changer (v 2) → (-) Music Changer (v 2)
+  - Quick Turns (v 10) → (-) Quick Turns (v 10)
+  - Really Advanced Setup (v 15) KR → (-) Really Advanced Setup (v 15) KR
+  - UI - Promotion Tree for VP → (4b) Promotion Tree for VP
+  - (overhaul) Enlightenment Era for VP → (5) Enlightenment Era for VP
+  - (overhaul) Enlightenment Era for VP → (5L) Enlightenment Era for VP INT
+  - (over) More Unique Components for VP (v 89) → (7) More Unique Components for VP (v 89)
+  - (overL) More Unique Components for VP (v 89) INT → (7L) More Unique Components for VP (v 89) INT
+
+- 다음의 모드들을 업데이트했습니다:
+  - Air Archive for VP
+  - CAYM Balance Change
+  - CAYM Unit Change
+  - CAYM Improvement Change
+
+- UI - Gold Alerts (v 10) 모드를 ㅇㅇ(周年) 님의 수정본으로 업데이트했습니다.
+- CivSelection 모드가 제대로 적용되지 않던 문제를 고쳤습니다.
+- !Jarcast's Hidden Wonders (VP) INT 모드의 버전이 잘못 표기되는 문제를 고쳤습니다.
+- 유닛 보급 제한 감소를 위한 기본 모드를 Misc Tweaks for VP (v 4.10) 모드에서 Lower Supply Cap for Vox Populi BETA (v 3) 모드로 변경했습니다. 모드 설치에서는 둘 중 하나를 택일 하는게 가능하고 모드팩은 불가하기에 Lower Supply Cap for Vox Populi BETA (v 3) 모드로 아예 변경됩니다.
 
 ***
 
 ### [2025년 9월 22일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=427521) **(+모드 모음)**
+
 다음의 모드들을 업데이트했습니다:
 - !Jarcast's Hidden Wonders (VP) (v 3)
 - (6) Future Age for VP
@@ -13,6 +39,7 @@
 ***
 
 ### [2025년 9월 20일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=427373) **(+모드 모음)**
+
 - (6) Future Age for VP 모드를 업데이트했습니다.
 - (8) Enhanced Air Warfare 4VP (v 2) 모드를 (8) Air Archive for VP 모드로 업데이트했습니다.
 - (9a) CAYM Balance Change 모드를 VP 한국어 모드, 모드팩에 추가했습니다.
