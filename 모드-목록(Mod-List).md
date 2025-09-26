@@ -23,9 +23,6 @@ VP용 분대의 한국어 모드입니다. VP용 분대 모드는 스타크래�
 (7L) More Unique Components for VP (v 89) INT 
 VP용 3, 4번째 고유 요소 혹은 더 많은 고유 요소 모드입니다. VP 원본에 합쳐질 예정이라 업데이트가 멈췄고 최신 버전에서 실행만 되도록 한 패치된 버전을 썼습니다. 워낙 필수취급 받는 모드라 번역을 시도한 분이 한 둘이 아닌데 [ㅂㅈㅈㅈ님 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=195158) 이 있고, [ㅇㅇ(周年)님 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=331075) 도 있고, [CAYM님 번역본](https://cafe.naver.com/civilization4/290702) 도 있습니다. 이 모드는 CAYM님 번역본이면서 버그를 고친 버전입니다.
 
-[(4b) Promotion Tree for VP](https://cafe.naver.com/civilization4/290702)  
-게임에서 우측 상단 메뉴에 승급 트리를 보여주는 버튼을 추가해주는 모드입니다. 원본 모드에 한국어를 추가하는 수정을 했습니다. 더 이상 관리하는 사람이 없어 VP에서 분리된 모드로 실제 트리와 맞지 않더라도 고쳐질 계획은 없기에 참고만 하세요.  
-
 [(7) VP Community Events](https://forums.civfanatics.com/threads/community-patch-events-development.569321/)  
 VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (7) VP 커뮤니티 이벤트가 200여개나 되는 그 완성본. [종교 이벤트 문제가 있어 패치](https://forums.civfanatics.com/threads/community-patch-events-development.569321/post-16514654) 를 적용했습니다. 한국어 번역은 hyuckkim님의 ChatGPT 번역을 살짝 수정했습니다.  
 ※ CAYM님의 Tweak 모드 중 밸런스 변경과 유닛 변경 모드는 차단 관계로 같이 사용할 수 없습니다.
