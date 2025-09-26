@@ -16,15 +16,19 @@ VP용 분대의 한국어 모드입니다. VP용 분대 모드는 스타크래�
 ***
 
 ### VP에서 분리, 추가 예정 모드  
-[(over) More Unique Components for VP (v 89)](https://forums.civfanatics.com/resources/unofficial-hotfixed-3rd-and-4th-unique-component-for-vp.32457/)  
-(overL) More Unique Components for VP (v 89) INT  
-VP용 3, 4번째 고유 요소 혹은 더 많은 고유 요소 모드입니다. VP 원본에 합쳐질 예정이라 업데이트가 멈췄고 최신 버전에서 실행만 되도록 한 패치된 버전을 썼습니다. 워낙 필수취급 받는 모드라 번역을 시도한 분이 한 둘이 아닌데 [ㅂㅈㅈㅈ님 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=195158) 이 있고, [ㅇㅇ(周年)님이 쓴 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=331075) 도 있고, [계몽 모드용으로 만든 CAYM님 번역본](https://cafe.naver.com/civilization4/289556) 도 있습니다. 여기에 포함된 한국어 번역은 [CAYM님의 4UCUA 한국어 모드](https://cafe.naver.com/civilization4/289556) 를 기반으로 수정을 한 버전입니다.  
+[(4b) Promotion Tree for VP](https://cafe.naver.com/civilization4/290702)  
+게임에서 우측 상단 메뉴에 승급 트리를 보여주는 버튼을 추가해주는 모드입니다. 원본 모드에 한국어를 추가하는 수정을 했습니다. 더 이상 관리하는 사람이 없어 VP에서 분리된 모드로 실제 트리와 맞지 않더라도 고쳐질 계획은 없기에 참고만 하세요.  
+
+[(7) More Unique Components for VP (v 89)](https://cafe.naver.com/civilization4/290702)  
+(7L) More Unique Components for VP (v 89) INT 
+VP용 3, 4번째 고유 요소 혹은 더 많은 고유 요소 모드입니다. VP 원본에 합쳐질 예정이라 업데이트가 멈췄고 최신 버전에서 실행만 되도록 한 패치된 버전을 썼습니다. 워낙 필수취급 받는 모드라 번역을 시도한 분이 한 둘이 아닌데 [ㅂㅈㅈㅈ님 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=195158) 이 있고, [ㅇㅇ(周年)님 번역본](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=331075) 도 있고, [CAYM님 번역본](https://cafe.naver.com/civilization4/290702) 도 있습니다. 이 모드는 CAYM님 번역본이면서 버그를 고친 버전입니다.
+
+[(4b) Promotion Tree for VP](https://cafe.naver.com/civilization4/290702)  
+게임에서 우측 상단 메뉴에 승급 트리를 보여주는 버튼을 추가해주는 모드입니다. 원본 모드에 한국어를 추가하는 수정을 했습니다. 더 이상 관리하는 사람이 없어 VP에서 분리된 모드로 실제 트리와 맞지 않더라도 고쳐질 계획은 없기에 참고만 하세요.  
 
 [(7) VP Community Events](https://forums.civfanatics.com/threads/community-patch-events-development.569321/)  
 VP에 내장된 이벤트가 12개짜리 데모 버전 같은 맛보기 라면 (7) VP 커뮤니티 이벤트가 200여개나 되는 그 완성본. [종교 이벤트 문제가 있어 패치](https://forums.civfanatics.com/threads/community-patch-events-development.569321/post-16514654) 를 적용했습니다. 한국어 번역은 hyuckkim님의 ChatGPT 번역을 살짝 수정했습니다.  
-
-[UI - Promotion Tree for VP](https://forums.civfanatics.com/threads/ui-promotion-tree-for-vp.690546/)  
-게임에서 우측 상단 메뉴에 승급 트리를 보여주는 버튼을 추가해주는 모드입니다. 원본 모드에 한국어를 추가하는 수정을 했습니다. 더 이상 관리하는 사람이 없어 VP에서 분리된 모드로 실제 트리와 맞지 않더라도 고쳐질 계획은 없기에 참고만 하세요.  
+※ CAYM님의 Tweak 모드 중 밸런스 변경과 유닛 변경 모드는 차단 관계로 같이 사용할 수 없습니다.
 
 ***
 
@@ -167,34 +171,33 @@ Wake All and Upgrade All Units In Military Overview (v 1) (INT)
 ***
 
 ### VP용 컨텐츠 모드  
-[!Jarcast's Hidden Wonders (VP) KR (v 2)](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=418755)  
+[!Jarcast's Hidden Wonders (VP) KR (v 3)](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=418755)  
 More Wonder와는 별개의 모드로 함께 사용 가능한 불가사의 추가 모드입니다. 팀타님이 원본을 수정해서 만드셨기에 별도의 [원본 모드](https://forums.civfanatics.com/threads/jarcasts-hidden-wonders-for-vp.698137/)를 요구하지 않습니다.  
 
 [!Jarcast's Volcanoes for VP (v 7)](https://forums.civfanatics.com/threads/volcanoes-for-vp.689150/)  
 !Jarcast's Volcanoes for VP (v 7) INT  
 화산과 함께 관련된 요소들을 추가해주는 모드입니다.  
 
-[(6) Future Age for VP](https://cafe.naver.com/civilization4/290652)  
+[(5) Enlightenment Era for VP](https://cafe.naver.com/civilization4/290702)  
+많은 이들의 사랑을 받는 계몽 시대 모드로 혹자왈 이 모드가 없으면 VP를 할 이유가 없다고 할 정도로 인기입니다. [CAYM님의 번역본](https://cafe.naver.com/civilization4/289556) 겸 수정본을 사용하고 있습니다.  
+
+[(6) Future Age for VP](https://cafe.naver.com/civilization4/290702)  
 시대가 미래로 갈수록 문명 5에서도 VP에서도 다소 부실하다는 평이 많은데 이를 보완해주는 미래 시대를 추가해주는 모드입니다.
+
+[(8) Air Archive for VP](https://cafe.naver.com/civilization4/290702)  
+공군 유닛을 추가해주는 모드입니다. 두 가지 번역이 존재하는데 하나는 [어느 유동닉님이 그림판 그림으로 그린 파일로 제공](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=275066) 했고, 다른 하나는 [CAYM님의 번역본](https://cafe.naver.com/civilization4/290702) 이 존재합니다. 이 모드는 CAYM님 번역 및 수정본을 사용합니다.  
+
+[(9a) CAYM Balance Change](https://cafe.naver.com/civilization4/290702)  
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 밸런스 변경 모드입니다.  
+
+[(9b) CAYM Unit Change](https://cafe.naver.com/civilization4/290702)  
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 유닛 변경 모드입니다.  
+
+[(9c) CAYM Improvement Change](https://cafe.naver.com/civilization4/290702)  
+CAYM님의 Tweaks 모드 중 하나로 CAYM님의 시설 변경 모드입니다.  
 
 [(game) Capture+++ (v 5)](https://forums.civfanatics.com/threads/capture.636764/)  
 개척자, 위인(+고유 위인), 외교, 종교 유닛, 우주선 부품도 포획할 수 있게 해주는 모드입니다.  
-
-[(8) Enhanced Air Warfare 4VP (v 2)](https://cafe.naver.com/civilization4/290678)  
-공군 유닛을 추가해주는 모드입니다. 두 가지 번역이 존재하는데 하나는 [어느 유동닉님이 그림판 그림으로 그린 파일로 제공](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=275066) 했고, 다른 하나는 [CAYM님의 번역본](https://cafe.naver.com/civilization4/289556) 이 존재합니다. 이 번역은 CAYM님 번역본을 사용합니다.  
-
-[(9a) CAYM Balance Change](https://cafe.naver.com/civilization4/290678)  
-CAYM님의 Tweaks 모드 중 하나로 CAYM님의 밸런스 변경 모드입니다.  
-
-[(9b) CAYM Unit Change](https://cafe.naver.com/civilization4/290678)  
-CAYM님의 Tweaks 모드 중 하나로 CAYM님의 유닛 변경 모드입니다.  
-
-[(9c) CAYM Improvement Change](https://cafe.naver.com/civilization4/290678)  
-CAYM님의 Tweaks 모드 중 하나로 CAYM님의 시설 변경 모드입니다.  
-
-[(overhaul) Enlightenment Era for VP](https://forums.civfanatics.com/threads/enlightenment-era-for-vp-4-22.698499/)  
-(overhaul) Enlightenment Era for VP INT  
-많은 이들의 사랑을 받는 계몽 시대 모드로 혹자왈 이 모드가 없으면 VP를 할 이유가 없다고 할 정도로 인기입니다. 역시나 [CAYM님의 번역본](https://cafe.naver.com/civilization4/289556) 이 존재합니다만, 이번에도 참조하되 대부분 새로 번역을 했습니다. 계몽 모드는 다행히 Hokath님이 CAYM님 버전을 기반으로 최신 버전에 맞게 개량해주신 덕에 이를 이용하고 있습니다.  
 
 [(overhaul) More Wonders for VP](https://forums.civfanatics.com/threads/poll-more-wonders-for-vp.653498/)  
 (overhaul) More Wonders for VP INT (AI)  
@@ -436,7 +439,6 @@ Recon Pay (Xtra2) Free ZoC (v 3) INT
 
 [(ui) City-States Leaders for VP](https://forums.civfanatics.com/threads/city-states-leaders-for-vp.636763/)  
 도시 국가에 지도자 초상화를 추가해주는 모드입니다.  
-※ 비영어판 문명 5 한정으로 오류가 발생하는 문제가 다음 업데이트에서 수정될 예정에 있습니다.  
 
 [Animations and Effects](https://forums.civfanatics.com/threads/danrells-civ5-units-thread.465145/)  
 유닛의 애니메이션과 그래픽 효과를 개선하는 모드입니다.  
@@ -474,6 +476,7 @@ Hokath님이 제작한 모드들의 집합체로 일부 국가, 기업, 트리, 
 
 [pdansTweaks](https://forums.civfanatics.com/threads/pineappledan-tweaks-for-vp.668932/)  
 Pineappledan님의 아이디어와 밸런스로 게임을 수정한 모드입니다.  
+※ 현재 CAYM님의 Tweak 모드와는 차단으로 사용할 수 없습니다.
 
 [Renewable Energy (v 1)](https://steamcommunity.com/sharedfiles/filedetails/?id=338218392)  
 재생 에너지 생산 건물을 추가합니다.  
@@ -486,21 +489,30 @@ TorpedoBoat (v19) INT
 
 ### 영구 제외된 모드  
 
-[Faster Turn Processing](https://steamcommunity.com/sharedfiles/filedetails/?id=2625109123)  
-한 때 VP에 포함되었다가 제외되었던 LuaJIT의 포크된 버전인 MoonJIT를 문명 5에 적용하는 .dll 파일입니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1) 턴렉 감소를 노렸으나 버그가 더 심해 결국 제외되었습니다.  
-
-[=Named Ethnic Units= (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
-각 문명의 역사적, 문화적 정체성을 반영하도록 43개 문명의 250개 이상의 고유 유닛 디자인과 이름을 개선합니다. 오류를 제보 받아 제외되었습니다.
-
 [(7a) VP Events Overhaul (Expansion Pack system) (v 2.1)](https://forums.civfanatics.com/threads/7a-vp-events-overhaul-expansion-pack-system.688052/)  
 VP 커뮤니티 이벤트 모드를 오버홀하는 모드입니다. 최신 VP와 호환되지 않는 문제로 제외 되었습니다.  
 
 [(n) Religious Victory](https://forums.civfanatics.com/threads/religious-victory.689729/)  
 종교 승리를 추가해주는 모드입니다. 번역까지 끝마쳤지만, 게임이 아예 진행 불가능한 문제가 있어 제외되었습니다.  
 
+[(overhaul) Enhanced Air Warfare 4VP (v 1.9)](https://forums.civfanatics.com/threads/enhanced-air-warfare-4vp.656114/)  
+(overhaul) Enhanced Air Warfare 4VP INT  
+CAYM님의 최신 수정본으로 교체되었습니다.  
+
+[(overhaul) Enlightenment Era for VP](https://forums.civfanatics.com/threads/enlightenment-era-for-vp-4-22.698499/)  
+(overhaul) Enlightenment Era for VP INT  
+CAYM님의 최신 수정본으로 교체되었습니다.  
+
+[(over) More Unique Components for VP (v 89)](https://forums.civfanatics.com/threads/3rd-and-4th-unique-components-for-vp-official-thread.631657/)  
+(overL) More Unique Components for VP (v 89) INT  
+CAYM님의 최신 수정본으로 교체되었습니다.  
+
 [(text) Promotion Overhaul for VP](https://forums.civfanatics.com/threads/promotion-overhaul-for-vp.626728/)  
 (text) Promotion Overhaul for VP INT (AI)  
 유닛 승급 정보를 가시성 좋게 표시 해주는 모드로 구글 Gemini Pro 2.5 AI가 학습해 번역하였으나 최신 버전과 맞지 않는 내용으로 혼란을 줘 제외되었습니다.  
+
+[=Named Ethnic Units= (v 600)](https://steamcommunity.com/sharedfiles/filedetails/?id=3386762866)  
+각 문명의 역사적, 문화적 정체성을 반영하도록 43개 문명의 250개 이상의 고유 유닛 디자인과 이름을 개선합니다. 오류를 제보 받아 제외되었습니다.
 
 [City States Leaders II (compatible) (v 7)](https://forums.civfanatics.com/threads/city-states-leaders-ii.473670/)  
 City States Leaders II (compatible) (v 7) INT  
@@ -508,6 +520,9 @@ City States Leaders II (compatible) (v 7) INT
 [City States Leaders II CS Mods art pack (v 1)](https://forums.civfanatics.com/threads/city-states-leaders-ii.473670/)  
 City States Leaders II INT  
 도시 국가에 지도자 초상화를 추가해주는 모드입니다. 가장 최신이자 현재도 개발 중인 [City-States Leaders for VP](https://forums.civfanatics.com/threads/city-states-leaders-for-vp.636763/) 가 있어 대체합니다.  
+
+[Faster Turn Processing](https://steamcommunity.com/sharedfiles/filedetails/?id=2625109123)  
+한 때 VP에 포함되었다가 제외되었던 LuaJIT의 포크된 버전인 MoonJIT를 문명 5에 적용하는 .dll 파일입니다. [LuaJIT에 대한 설명은 여기를 참조해주세요.](https://namu.wiki/w/Lua#s-4.1) 턴렉 감소를 노렸으나 버그가 더 심해 결국 제외되었습니다.  
 
 [More Right Click Shortcuts (v 1)](https://forums.civfanatics.com/resources/more-right-click-shortcuts.30060/)  
 마우스 오른쪽 클릭으로 할 수 있는 것들을 좀 더 추가해주는 모드입니다. 그러나 다른 모드들과 충돌로 인해 빠졌습니다.  
