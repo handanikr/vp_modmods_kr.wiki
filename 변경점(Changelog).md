@@ -1,5 +1,18 @@
 ***
 
+### [2025년 9월 29일]() **(+모드 모음)**
+- 다음의 모드들을 업데이트했습니다:
+  - (5) Enlightenment Era for VP
+  - (5L) Enlightenment Era for VP INT
+  - (7) More Unique Components for VP (v 89)
+  - (7L) More Unique Components for VP (v 89) INT
+  - (9a) CAYM Balance Change
+  - (9b) CAYM Unit Change
+  - (9c) CAYM Improvement Change
+- Wonder Race (v 7) KR 모드의 번역을 ㅇㅇ(周年)님의 번역으로 교체했습니다.
+
+***
+
 ### [2025년 9월 26일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=427942) **(+모드 모음)**
 
 - 다음의 모드들을 CAYM님 권장안으로 변경 및 업데이트했습니다:
