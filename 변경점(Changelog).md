@@ -1,6 +1,6 @@
 ***
 
-### [2025년 9월 29일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=428198) **(+모드 모음)**
+### [2025년 9월 30일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=428198) **(+모드 모음)**
 
 - (9c) CAYM Improvement Change 모드의 버그를 패치했습니다.
 
