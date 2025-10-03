@@ -1,5 +1,17 @@
 ***
 
+### [2025년 10월 4일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=428520) **(+모드 모음)**
+
+- 다음의 모드들을 업데이트했습니다:
+  - !Jarcast's Hidden Wonders (VP) (v 3)
+  - (5) Enlightenment Era for VP
+  - (5L) Enlightenment Era for VP INT
+  - (6) Future Age for VP
+  - (7) More Unique Components for VP (v 89)
+  - (7L) More Unique Components for VP (v 89) INT
+
+***
+
 ### [2025년 9월 30일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=428198) **(+모드 모음)**
 
 - (9c) CAYM Improvement Change 모드의 버그를 패치했습니다.
