@@ -1,5 +1,10 @@
 ***
 
+### [2025년 11월 11일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=430986) **(+모드 모음)**
+- 성스러운 법정 설명에 빠진 " ] " 를 추가했습니다.
+
+***
+
 ### [2025년 10월 4일](https://gall.dcinside.com/mgallery/board/view/?id=civilization&no=428520) **(+모드 모음)**
 
 - 다음의 모드들을 업데이트했습니다:
