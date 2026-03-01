@@ -11,19 +11,64 @@
 
 ***
 
+### Q. VP 한국어의 설치 순서가 어떻게 되나요?
+
+**모드**:  
+1. VP 원본을 먼저 설치하세요.  
+2. VP 한국어 혹은 VP 한국어 모드모음을 설치하세요.  
+  
+**모드팩**:  
+1. VP 한국어 모드팩 혹은 VP 한국어 엄선된 모드팩을 바로 설치하세요.  
+
+***
+
+### Q. VP 실행에 주의해야 할 사항이 있나요?  
+  
+1. VP를 설치하고 나서 **문메폴 한글 패치는 따로 설치하지 마세요!** 서로 호환이 안 되서 망가질뿐더러 이미 내장된 문메폴 한패가 VP에 맞춰 개조되어 있습니다.  
+2. VP 한국어를 설치하고 나서 **무결성 검사를 돌리시면 안 됩니다!** VP 한국어에 내장된 개조된 문메폴 한글 패치가 문명 5 기본 파일로 되돌아가 망가집니다.  
+3. 문명 5 제작사 파이락시스의 잘못으로 바탕화면 바로가기 파일에 문제가 있습니다. 문명 5나 모드는 무조건 스팀에서 직접 다이렉트X 11로 실행하는 것을 권장합니다.
+4. 가끔 윈도 11이나 다이렉트X 11에서 문제가 있어 윈도 버전을 다운그레이드하거나 다이렉트X 9로 실행하는 분들이 있습니다. 현재 문명 5는 윈도 11에서도 잘 돌아가고 전체 창 모드나 HDR이 없는 게임임에도 윈도 11에 내장된 XBOX 관련 앱이 전체 화면을 전체 창 모드처럼 만들어주고 자동으로 HDR을 만들어주는 기능까지 있어 어떤 면에서는 윈도 11이 나은 면도 많습니다. 물론 요즘 윈도가 잊을만하면 사고를 쳐서 맹신은 못 합니다만, 윈도의 문제는 의외로 적은 편이니 가급적 윈도 11에서 다이렉트 X11로 실행하는 걸 권장합니다.
+
+***
+
+### Q. VP 한국어 모드 모음과 엄선된 모드팩은 무엇인가요?  
+  
+그동안 여러 많은 기여자분들께서 VP용으로 만들어진 모드들을 한국어로 번역해오셨습니다. 이 분들이 번역한 모드들을 모아놓은 것이 VP 한국어 모드 모음입니다. 대부분 VP 4.22용이며 일부는 VP 5 버전용으로 업데이트 되었습니다. 다만, 어쨌든 VP 자체는 아니기에 모드 충돌 같은 문제가 언제든 생길 수 있다는 것을 감안하고 쓰도록 하고 있습니다. 그래서 처음 하는 분들이나 이런 문제를 겪지 않고 싶은 분들에게는 일단 VP 자체만 즐겨보는 걸 권장하고 있습니다.  
+  
+엄선된 모드팩은 이런 모드들 중 한국 분들에게 가장 사랑받고 필수라 여기던 모드들만을 모아 모드팩으로 만들었습니다.  
+
+***
+
 ### Q. 이전 버전에서 업데이트 할 때는 이전 버전을 지워줘야 하나요?  
 
 설치 프로그램에는 이전 버전을 삭제하는 (정확히는 모드가 설치되는 경로의 현재 내용물을 지워주는) 기능이 내장되어 있습니다. 근데 저도 습관상 자꾸 지우게 되는 건 안 비밀. 다만, 언인스톨은 없어 아예 지우고자 하시면 수동으로 직접 지워주셔야 합니다.  
 
 ***
 
+### Q. 게임 플레이가 이상하게 진행되는 것 같아요!  
+
+간혹 새로운 게임을 할 때 남아있던 cache 폴더의 내용물이 문제를 일으킵니다. 이 폴더를 비우고 시작하면 깨끗하게 새로운 게임을 할 수 있고, 문제가 생길 가능성을 줄여준다고 합니다. 특히 모드팩으로 멀티플레이를 할 때는 반드시 시작 전에 cache 폴더를 비우는 걸 VP 모드팩 공식 버전에서도 권장하고 있습니다.  
+
+C:\Users\당신의 계정명\문서(Documents)\My Games\Sid Meier's Civilization 5\cache  
+
+***
+
 ### Q. 모드와 모드팩을 지우고 싶어요!  
 
-모드 설치 경로: C:\Users\당신의계정명\문서(Documents)\My Games\Sid Meier's Civilization 5\MODS  
+모드 설치 경로: C:\Users\당신의 계정명\문서(Documents)\My Games\Sid Meier's Civilization 5\MODS  
 모드팩 설치 경로: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization V\Assets\DLC  
 
-모드와 모드팩은 기본적으론 저 경로에 설치됩니다. **MP_MODSPACK, UI_bc1, VPUI, UI_CustomModScreen, UI_SukMainMenu, VT** 이렇게 6개 폴더를 통째로 지우면 됩니다.  
+모드와 모드팩은 기본적으론 저 경로에 설치됩니다. **MP_MODSPACK, UI_bc1, VPUI, UI_CustomModScreen, UI_SukMainMenu, VT** 등 문명 5와 관련 없는 폴더 들을 통째로 지우면 됩니다.  
 
+***
+  
+### Q. 문명 5 전체에 문제가 생긴 것 같은데 방법이 없을까요?  
+
+문명 5는 스팀에서 삭제를 해도 제대로 다 지워지지 않고 찌꺼기가 남습니다. 위 설명대로 모드와 모드팩을 지우는 방법으로도 해결이 안 된다면 최후의 방법으로 문명 5 전체를 지우고 새로 설치하는 방법을 권해드립니다. 아래의 폴더의 내용물을 싹 지우셔야 합니다.
+  
+1. C:\Users\당신의 계정명\Documents\My Games\Sid Meier's Civilization 5  
+2. C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization V  
+  
 ***
 
 ### Q. 모드팩으로 하는데 오른쪽 위에 있던 메뉴가 몇 개 사라졌어요!  
@@ -31,14 +76,6 @@
 모드팩을 만들 때 마다 기본 경로 기준으로 C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization V\Assets\DLC\MP_MODSPACK\Mods\(1) Community Patch\Core Files\Overrides 폴더에 InGame.lua파일이 만들어집니다. 이 파일은 기본 문명 5 UI 정보가 담긴 파일로 Overrides(강제로 덮어 씌우는) 항목에 들어가 있어 VP용 EUI로 나와야할 UI가 기본 문명 5 UI로 나오는 문제가 발생합니다. 그래서 배포하기 전에 이걸 지워야 비로소 모드팩이 완성됩니다.  
 
 근데 제가 이걸 까먹고 빼먹는 실수를 곧잘합니다. (...) 혹시라도 모드팩에 이 파일이 여전히 존재한다면, 지우고 쓰시면 정상 작동합니다. 다만, 지우실 때 조심하셔야 하는 게 저 경로 말고도 다른 폴더에도 InGame.Lua 파일이 존재하는지라 잘못 지우면 정상 작동하지 않는 불상사가 발생하니 경로를 꼭 확인해주세요. 불편을 끼쳐드려 죄송합니다.  
-
-***
-
-### Q. 멀티플레이가 이상하게 진행되는 것 같아요!  
-
-VP 공식 모드팩 제작자의 발언에 따르면, 멀티 플레이를 할 때마다 아래에 있는 cache 폴더의 내용물을 전부 비우라고 합니다. 이러면 깨끗하게 새로운 게임을 할 수 있고, 문제가 생길 가능성을 줄여준다고 합니다.  
-
-C:\Users\당신의계정명\문서(Documents)\My Games\Sid Meier's Civilization 5\cache  
 
 ***
 
@@ -56,11 +93,7 @@ C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization V\Assets\
 
 ### Q. VP용 IGE(InGame Editor for VP)를 쓰고 싶어요!  
 
-이미 IGE가 포함되어 있습니다만, 따로 추가해서 쓰려는 분들은 현재 VP용 IGE의 마지막 업데이트가 2023년에 멈춰 있어 최신 버전의 VP에서 제대로 동작하지 않는 문제가 있으니 아래의 방법을 참고하세요.  
-  
-1. [VP용 IGE](https://forums.civfanatics.com/threads/ingame-editor-for-vp.679650/)를 다운로드 받으세요.  
-2. IGE_API_Data.lua 파일을 [이 파일](https://forums.civfanatics.com/attachments/ige_api_data-zip.711758/)로 새로 교체하세요.    
-3. IGE_API_Terrain.lua 파일을 [이 파일](https://forums.civfanatics.com/attachments/ige_api_terrain-zip.714924/)로 새로 교체하세요.  
+[여기](https://forums.civfanatics.com/threads/ingame-editor-for-vp.679650/)에서 다운로드 받으실 수 있습니다.  
 
 ***
 
